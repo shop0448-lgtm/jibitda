@@ -123,9 +123,9 @@ def call(url, params):
         print("APPLYHOME_KEY 가 비어 있습니다. 저장소 Settings > Secrets and variables > Actions 에 넣어 주세요."); sys.exit(1)
     q = urllib.parse.urlencode({"serviceKey": key, **params})
     last = ""
-    for attempt in range(4):
+    for attempt in range(3):
         try:
-            with urllib.request.urlopen(url + "?" + q, timeout=40) as r:
+            with urllib.request.urlopen(url + "?" + q, timeout=25) as r:
                 raw = r.read().decode("utf-8", "replace")
             try:
                 data = json.loads(raw)
@@ -447,7 +447,7 @@ def main():
         store[pid] = norm(r, old.get("first_seen") or TODAY.isoformat())
 
     # 공급정보: 처음 보는 공고 + 진행 중인데 3일 넘게 지난 캐시만 다시 조회
-    calls = 0
+    calls, fails, t0 = 0, 0, time.time()
     for pid, n in sorted(store.items(), key=lambda kv: kv[1].get("post", ""), reverse=True):
         if sample:
             if pid in sample.get("supply", {}): supply[pid] = {**parse_supply(sample["supply"][pid]), "fetched": TODAY.isoformat()}
@@ -455,9 +455,10 @@ def main():
         c = supply.get(pid)
         fd = pdate((c or {}).get("fetched"))
         stale = (not c) or (not fd) or (is_open(n) and (TODAY - fd).days >= 3)
-        if not stale or calls >= SUPPLY_LIMIT or not n.get("spl"): continue
+        if not stale or calls >= SUPPLY_LIMIT or not n.get("spl") or fails >= 10 or time.time() - t0 > 480: continue
         sp = fetch_supply(n); calls += 1; time.sleep(0.05)
-        if sp is not None: supply[pid] = {**sp, "fetched": TODAY.isoformat()}
+        if sp is not None: supply[pid] = {**sp, "fetched": TODAY.isoformat()}; fails = 0
+        else: fails += 1
     print("공급정보 조회:", calls, "건")
 
     if not sample:

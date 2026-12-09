@@ -230,7 +230,7 @@ def geocode_danji(all_n, supply, limit=200):
             for r in L["rows"]:
                 nm = str(r.get("SBD_LGO_NM") or "").strip()
                 k = f"K:{n.get('region_nm', '')} {nm}"
-                if not nm or k in geo or calls >= limit: continue
+                if not nm or k in geo or calls >= limit or X.FAILS.get("dapi.kakao.com", 0) >= 5 or time.time() > X.DEADLINE: continue
                 t = X._get("https://dapi.kakao.com/v2/local/search/keyword.json?" + urllib.parse.urlencode({"query": k[2:], "size": 1}),
                            {"Authorization": "KakaoAK " + key})
                 hit = None

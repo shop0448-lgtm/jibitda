@@ -1,20 +1,35 @@
 # -*- coding: utf-8 -*-
 """집있다 부가 기능: 청약 캘린더, 유형별 가이드, 나에게 맞는 공공주택 찾기, 관심 공고(저장함),
 공공주택 뉴스(네이버), 매입임대 주소 좌표(카카오), list.json, llms.txt"""
-import os, re, json, time, html as _html, datetime as dt, urllib.request, urllib.parse, calendar
+import os, re, json, time, html as _html, datetime as dt, urllib.request, urllib.parse, urllib.error, calendar
 import generate as G
 from tpl import page, esc, u, full
 from config import NAME, SLOGAN
 from content import GUIDES, CHECKED
 
-def _get(url, headers=None, timeout=30):
-    for attempt in range(3):
+FAILS = {}      # 서비스별 연속 실패 횟수 — 5번 연속 실패하면 그 서비스는 이번 실행에서 건너뜀
+DEADLINE = time.time() + 15 * 60   # 부가 기능 전체 시간 한도(15분)
+
+def _get(url, headers=None, timeout=20):
+    svc = urllib.parse.urlparse(url).netloc
+    if FAILS.get(svc, 0) >= 5 or time.time() > DEADLINE: return ""
+    for attempt in range(2):
         try:
             req = urllib.request.Request(url, headers=headers or {})
             with urllib.request.urlopen(req, timeout=timeout) as r:
+                FAILS[svc] = 0
                 return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            body = ""
+            try: body = e.read().decode("utf-8", "replace")[:200]
+            except Exception: pass
+            print(f"{svc} HTTP {e.code}:", re.sub(r"\s+", " ", body))
+            if 400 <= e.code < 500: break          # 키·권한 문제는 다시 해도 같음
+            time.sleep(2)
         except Exception as e:
-            print("재시도", url.split("?")[0], e); time.sleep(2 + attempt * 3)
+            print("재시도", svc, e); time.sleep(2)
+    FAILS[svc] = FAILS.get(svc, 0) + 1
+    if FAILS[svc] == 5: print(f"{svc} 5번 연속 실패 — 이번 실행에서는 건너뜁니다.")
     return ""
 
 def _load(name, default): return G.jload(os.path.join(G.DATA, name), default)
@@ -41,7 +56,7 @@ def geocode(supply, limit=300):
             for r in L["rows"]:
                 for k in ADDR_KEYS:
                     a = str(r.get(k) or "").strip()
-                    if not a or a in geo or calls >= limit: continue
+                    if not a or a in geo or calls >= limit or FAILS.get("dapi.kakao.com", 0) >= 5 or time.time() > DEADLINE: continue
                     q = re.sub(r"\(.*?\)|외\s*\d+.*$", "", a).strip()
                     hit = None
                     for kind in ("address", "keyword"):
