@@ -1,0 +1,291 @@
+{
+ "notices": [
+  {
+   "PAN_ID": "S0001",
+   "UPP_AIS_TP_CD": "06",
+   "UPP_AIS_TP_NM": "임대주택",
+   "AIS_TP_CD": "10",
+   "AIS_TP_CD_NM": "행복주택",
+   "SPL_INF_TP_CD": "063",
+   "CCR_CNNT_SYS_DS_CD": "03",
+   "PAN_NM": "[샘플] 서울 ○○지구 행복주택 입주자 모집",
+   "CNP_CD_NM": "서울특별시",
+   "PAN_NT_ST_DT": "2026.11.30",
+   "CLSG_DT": "2026.12.12",
+   "PAN_SS": "접수중",
+   "DTL_URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=S0001",
+   "PAN_DT": "20261130"
+  },
+  {
+   "PAN_ID": "S0002",
+   "UPP_AIS_TP_CD": "13",
+   "UPP_AIS_TP_NM": "주거복지",
+   "AIS_TP_CD": "26",
+   "AIS_TP_CD_NM": "청년매입임대",
+   "SPL_INF_TP_CD": "131",
+   "CCR_CNNT_SYS_DS_CD": "03",
+   "PAN_NM": "[샘플] 경기남부 청년 매입임대주택 예비입주자 모집",
+   "CNP_CD_NM": "경기도",
+   "PAN_NT_ST_DT": "2026.12.04",
+   "CLSG_DT": "2026.12.15",
+   "PAN_SS": "접수중",
+   "DTL_URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=S0002",
+   "PAN_DT": "20261204"
+  },
+  {
+   "PAN_ID": "S0003",
+   "UPP_AIS_TP_CD": "06",
+   "UPP_AIS_TP_NM": "임대주택",
+   "AIS_TP_CD": "07",
+   "AIS_TP_CD_NM": "국민임대",
+   "SPL_INF_TP_CD": "062",
+   "CCR_CNNT_SYS_DS_CD": "03",
+   "PAN_NM": "[샘플] 인천 ○○ 국민임대주택 예비입주자 모집",
+   "CNP_CD_NM": "인천광역시",
+   "PAN_NT_ST_DT": "2026.12.07",
+   "CLSG_DT": "2026.12.22",
+   "PAN_SS": "공고중",
+   "DTL_URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=S0003",
+   "PAN_DT": "20261207"
+  },
+  {
+   "PAN_ID": "S0004",
+   "UPP_AIS_TP_CD": "39",
+   "UPP_AIS_TP_NM": "신혼희망타운",
+   "AIS_TP_CD": "39",
+   "AIS_TP_CD_NM": "신혼희망타운",
+   "SPL_INF_TP_CD": "390",
+   "CCR_CNNT_SYS_DS_CD": "02",
+   "PAN_NM": "[샘플] 경기 ○○ 신혼희망타운 입주자 모집",
+   "CNP_CD_NM": "경기도",
+   "PAN_NT_ST_DT": "2026.12.08",
+   "CLSG_DT": "2026.12.30",
+   "PAN_SS": "공고중",
+   "DTL_URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=S0004",
+   "PAN_DT": "20261208"
+  },
+  {
+   "PAN_ID": "S0005",
+   "UPP_AIS_TP_CD": "05",
+   "UPP_AIS_TP_NM": "분양주택",
+   "AIS_TP_CD": "05",
+   "AIS_TP_CD_NM": "분양주택",
+   "SPL_INF_TP_CD": "050",
+   "CCR_CNNT_SYS_DS_CD": "02",
+   "PAN_NM": "[샘플] 세종 ○○ 공공분양(뉴홈) 입주자 모집",
+   "CNP_CD_NM": "세종특별자치시",
+   "PAN_NT_ST_DT": "2026.12.09",
+   "CLSG_DT": "2027.01.04",
+   "PAN_SS": "공고중",
+   "DTL_URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=S0005",
+   "PAN_DT": "20261209"
+  },
+  {
+   "PAN_ID": "S0006",
+   "UPP_AIS_TP_CD": "13",
+   "UPP_AIS_TP_NM": "주거복지",
+   "AIS_TP_CD": "27",
+   "AIS_TP_CD_NM": "신혼부부매입임대",
+   "SPL_INF_TP_CD": "132",
+   "CCR_CNNT_SYS_DS_CD": "03",
+   "PAN_NM": "[샘플] 부산 신혼부부 매입임대주택 입주자 모집",
+   "CNP_CD_NM": "부산광역시",
+   "PAN_NT_ST_DT": "2026.12.02",
+   "CLSG_DT": "2026.12.10",
+   "PAN_SS": "접수중",
+   "DTL_URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=S0006",
+   "PAN_DT": "20261202"
+  },
+  {
+   "PAN_ID": "S0007",
+   "UPP_AIS_TP_CD": "13",
+   "UPP_AIS_TP_NM": "주거복지",
+   "AIS_TP_CD": "17",
+   "AIS_TP_CD_NM": "청년전세임대",
+   "SPL_INF_TP_CD": "137",
+   "CCR_CNNT_SYS_DS_CD": "03",
+   "PAN_NM": "[샘플] 2026년 4차 청년 전세임대 입주자 모집",
+   "CNP_CD_NM": "전국",
+   "PAN_NT_ST_DT": "2026.12.05",
+   "CLSG_DT": "2027.01.09",
+   "PAN_SS": "접수중",
+   "DTL_URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=S0007",
+   "PAN_DT": "20261205"
+  },
+  {
+   "PAN_ID": "S0008",
+   "UPP_AIS_TP_CD": "06",
+   "UPP_AIS_TP_NM": "임대주택",
+   "AIS_TP_CD": "10",
+   "AIS_TP_CD_NM": "행복주택",
+   "SPL_INF_TP_CD": "063",
+   "CCR_CNNT_SYS_DS_CD": "03",
+   "PAN_NM": "[샘플] 대전 ○○ 행복주택(고령자) 추가모집",
+   "CNP_CD_NM": "대전광역시",
+   "PAN_NT_ST_DT": "2026.11.20",
+   "CLSG_DT": "2026.12.07",
+   "PAN_SS": "접수마감",
+   "DTL_URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=S0008",
+   "PAN_DT": "20261120"
+  },
+  {
+   "PAN_ID": "S0009",
+   "UPP_AIS_TP_CD": "06",
+   "UPP_AIS_TP_NM": "임대주택",
+   "AIS_TP_CD": "08",
+   "AIS_TP_CD_NM": "영구임대",
+   "SPL_INF_TP_CD": "062",
+   "CCR_CNNT_SYS_DS_CD": "03",
+   "PAN_NM": "[샘플] 전남광주 ○○ 영구임대 예비입주자 모집",
+   "CNP_CD_NM": "전남광주통합특별시",
+   "PAN_NT_ST_DT": "2026.12.06",
+   "CLSG_DT": "2026.12.19",
+   "PAN_SS": "접수중",
+   "DTL_URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=S0009",
+   "PAN_DT": "20261206"
+  },
+  {
+   "PAN_ID": "S0010",
+   "UPP_AIS_TP_CD": "06",
+   "UPP_AIS_TP_NM": "임대주택",
+   "AIS_TP_CD": "09",
+   "AIS_TP_CD_NM": "10년공공임대",
+   "SPL_INF_TP_CD": "060",
+   "CCR_CNNT_SYS_DS_CD": "02",
+   "PAN_NM": "[샘플] 충남 ○○ 10년 공공임대 잔여세대 모집",
+   "CNP_CD_NM": "충청남도",
+   "PAN_NT_ST_DT": "2026.12.08",
+   "CLSG_DT": "2026.12.16",
+   "PAN_SS": "접수중",
+   "DTL_URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=S0010",
+   "PAN_DT": "20261208"
+  }
+ ],
+ "supply": {
+  "S0001": {
+   "dsList01": [
+    {
+     "SBD_LGO_NM": "샘플 행복주택 A-3",
+     "HTY_NNA": "26A",
+     "DDO_AR": "26.85",
+     "SPL_AR": "39.1",
+     "HSH_CNT": "120",
+     "NOW_HSH_CNT": "40",
+     "LS_GMY": "38400000",
+     "RFE": "153000"
+    },
+    {
+     "SBD_LGO_NM": "샘플 행복주택 A-3",
+     "HTY_NNA": "36A",
+     "DDO_AR": "36.9",
+     "SPL_AR": "52.4",
+     "HSH_CNT": "80",
+     "NOW_HSH_CNT": "22",
+     "LS_GMY": "공고문 참조",
+     "RFE": "공고문 참조"
+    }
+   ],
+   "dsList01Nm": [
+    {
+     "SBD_LGO_NM": "단지명",
+     "HTY_NNA": "주택형",
+     "DDO_AR": "전용면적(㎡)",
+     "SPL_AR": "공급면적",
+     "HSH_CNT": "세대수",
+     "NOW_HSH_CNT": "금회공급 세대수",
+     "LS_GMY": "임대보증금(원)",
+     "RFE": "월임대료(원)"
+    }
+   ]
+  },
+  "S0002": {
+   "dsList01": [
+    {
+     "SBD_LGO_NM": "수원시",
+     "SBD_LGO_ADR": "경기도 수원시 팔달구 ○○로 12 (샘플)",
+     "HTY_DS_NM": "다세대",
+     "GNR_SPL_RMNO": "6",
+     "QUP_CNT": "18"
+    },
+    {
+     "SBD_LGO_NM": "수원시",
+     "SBD_LGO_ADR": "경기도 수원시 영통구 ○○로 45 (샘플)",
+     "HTY_DS_NM": "오피스텔",
+     "GNR_SPL_RMNO": "12",
+     "QUP_CNT": "36"
+    }
+   ],
+   "dsList01Nm": [
+    {
+     "SBD_LGO_NM": "지자체명",
+     "SBD_LGO_ADR": "주택정보",
+     "HTY_DS_NM": "주택유형",
+     "GNR_SPL_RMNO": "공급호수",
+     "QUP_CNT": "모집인원"
+    }
+   ]
+  },
+  "S0003": {
+   "dsList01": [
+    {
+     "SBD_LGO_NM": "샘플 국민임대 B-1",
+     "HTY_NNA": "46A",
+     "DDO_AR": "46.9",
+     "SPL_AR": "69.16",
+     "HSH_CNT": "177",
+     "NOW_HSH_CNT": "177",
+     "LS_GMY": "공고문 참조",
+     "RFE": "공고문 참조"
+    }
+   ],
+   "dsList01Nm": [
+    {
+     "SBD_LGO_NM": "단지명",
+     "HTY_NNA": "주택형",
+     "DDO_AR": "전용면적(㎡)",
+     "SPL_AR": "공급면적",
+     "HSH_CNT": "세대수",
+     "NOW_HSH_CNT": "금회공급 세대수",
+     "LS_GMY": "임대보증금(원)",
+     "RFE": "월임대료(원)"
+    }
+   ]
+  },
+  "S0008": {
+   "dsList01": [
+    {
+     "SBD_LGO_NM": "샘플 행복주택 A-3",
+     "HTY_NNA": "26A",
+     "DDO_AR": "26.85",
+     "SPL_AR": "39.1",
+     "HSH_CNT": "120",
+     "NOW_HSH_CNT": "40",
+     "LS_GMY": "38400000",
+     "RFE": "153000"
+    },
+    {
+     "SBD_LGO_NM": "샘플 행복주택 A-3",
+     "HTY_NNA": "36A",
+     "DDO_AR": "36.9",
+     "SPL_AR": "52.4",
+     "HSH_CNT": "80",
+     "NOW_HSH_CNT": "22",
+     "LS_GMY": "공고문 참조",
+     "RFE": "공고문 참조"
+    }
+   ],
+   "dsList01Nm": [
+    {
+     "SBD_LGO_NM": "단지명",
+     "HTY_NNA": "주택형",
+     "DDO_AR": "전용면적(㎡)",
+     "SPL_AR": "공급면적",
+     "HSH_CNT": "세대수",
+     "NOW_HSH_CNT": "금회공급 세대수",
+     "LS_GMY": "임대보증금(원)",
+     "RFE": "월임대료(원)"
+    }
+   ]
+  }
+ }
+}
