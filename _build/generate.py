@@ -7,7 +7,7 @@
         /saved/, /news/, /about/, /privacy/, sitemap.xml, robots.txt, 404.html, llms.txt, data/list.json
 - 저장: data/notices.json (공고 누적 — 마감된 공고 페이지도 계속 유지), data/supply.json (공급정보 캐시)
 """
-import os, sys, json, re, time, datetime as dt, urllib.request, urllib.parse
+import os, sys, json, re, time, datetime as dt, urllib.request, urllib.parse, urllib.error
 sys.path.insert(0, os.path.dirname(__file__))
 from tpl import page, esc, u, full
 from config import SITE, BASE, INDEX, NAME, SLOGAN, CONTACT
@@ -114,8 +114,13 @@ def kdate(d):
 def iso(d): return d.isoformat() if d else ""
 
 # ───────────────────────── 데이터 수집 ─────────────────────────
+AUTH_FAIL = []   # 인증 오류(401/403)가 나면 더 호출하지 않고 바로 멈춤
+
 def call(url, params):
-    key = os.environ["APPLYHOME_KEY"]
+    if AUTH_FAIL: return None
+    key = (os.environ.get("APPLYHOME_KEY") or "").strip()
+    if not key:
+        print("APPLYHOME_KEY 가 비어 있습니다. 저장소 Settings > Secrets and variables > Actions 에 넣어 주세요."); sys.exit(1)
     q = urllib.parse.urlencode({"serviceKey": key, **params})
     last = ""
     for attempt in range(4):
@@ -130,6 +135,18 @@ def call(url, params):
             for el in (data if isinstance(data, list) else [data]):
                 if isinstance(el, dict): merged.update(el)
             return merged
+        except urllib.error.HTTPError as e:
+            body = ""
+            try: body = e.read().decode("utf-8", "replace")
+            except Exception: pass
+            body = re.sub(r"\s+", " ", body).replace(key, "***")[:400]
+            print(f"HTTP {e.code} 응답:", body or "(내용 없음)")
+            if e.code in (401, 403):
+                AUTH_FAIL.append(e.code)
+                print("인증 오류입니다. 1) APPLYHOME_KEY 값이 공공데이터포털 '일반 인증키(Decoding)'와 같은지 "
+                      "2) 이 API(LH 분양임대공고문 조회) 활용신청이 '승인' 상태인지 확인하세요. 더 호출하지 않고 멈춥니다.")
+                return None
+            last = str(e); time.sleep(2 + attempt * 3)
         except Exception as e:
             last = str(e); print("재시도", attempt + 1, e); time.sleep(2 + attempt * 3)
     print("호출 실패:", url, last)
