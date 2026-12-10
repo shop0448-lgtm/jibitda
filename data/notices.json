@@ -18011,6 +18011,25 @@
 "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
 "url_m": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
 },
+"2015122300021176": {
+"agency": "LH",
+"ais_cd": "48",
+"ccr": "03",
+"close": "2026-12-31",
+"first_seen": "2026-12-10",
+"id": "2015122300021176",
+"last_seen": "2026-12-10",
+"name": "제천서부 통합공공임대주택 최초 입주자모집공고",
+"post": "2026-12-10",
+"region_nm": "충청북도",
+"spl": "062",
+"status": "공고중",
+"type_nm": "통합공공임대",
+"upp_cd": "06",
+"upp_nm": "임대주택",
+"url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+"url_m": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+},
 "2015122300021179": {
 "agency": "LH",
 "ais_cd": "07",
