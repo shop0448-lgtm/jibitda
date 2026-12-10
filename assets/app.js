@@ -103,11 +103,16 @@
   // 목록 필터 (지역·유형·대상)
   var box = document.getElementById("flt");
   if (box) {
-    var st = { r: "", t: "", g: "" };
+    var st = { r: "", t: "", g: "", q: "" };
+    var fq = document.getElementById("fq");
+    try { st.q = (new URLSearchParams(location.search).get("q") || "").trim(); } catch (e) {}
+    if (fq) { fq.value = st.q; fq.addEventListener("input", function () { st.q = fq.value.trim(); apply(); }); }
     var apply = function () {
-      var n = 0;
-      document.querySelectorAll(".card[data-r]").forEach(function (li) {
-        var ok = (!st.r || li.dataset.r === st.r) && (!st.t || li.dataset.t === st.t) && (!st.g || (" " + li.dataset.g + " ").indexOf(" " + st.g + " ") >= 0);
+      var n = 0, qs = st.q.toLowerCase().split(/\s+/).filter(Boolean);
+      document.querySelectorAll("[data-r][data-n]").forEach(function (li) {
+        var txt = (li.dataset.n + " " + li.textContent).toLowerCase();
+        var ok = (!st.r || li.dataset.r === st.r) && (!st.t || li.dataset.t === st.t) && (!st.g || (" " + li.dataset.g + " ").indexOf(" " + st.g + " ") >= 0)
+          && qs.every(function (w) { return txt.indexOf(w) >= 0; });
         li.style.display = ok ? "" : "none";
         if (ok && li.dataset.o === "1") n++;
       });

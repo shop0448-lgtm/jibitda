@@ -43,6 +43,7 @@ def export_list(all_n, supply):
                      "c": n.get("close", ""), "o": 1 if G.is_open(n) else 0, "s": G.supply_total(supply.get(n["id"])) or ""})
     G.write("data/list.json", json.dumps({"updated": G.UPDATED, "types": G.TYPE_NAME, "regions": G.REGION_NAME, "items": rows},
                                          ensure_ascii=False, separators=(",", ":")))
+    return rows
 
 # ───────────── 2) 매입임대 주소 → 좌표 (지도 화면은 다음 단계) ─────────────
 ADDR_KEYS = ("SBD_LGO_ADR", "DNG_HS_ADR", "HS_ADR", "ADR")

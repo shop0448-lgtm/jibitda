@@ -185,7 +185,7 @@ def calc_page():
     return path
 
 # ───────────── 6) 공공주택 지도 ─────────────
-def map_data(all_n, supply, geo):
+def map_data(all_n, supply, geo, rows):
     pts = []
     for n in all_n:
         sp = supply.get(n["id"]) or {}
@@ -202,9 +202,10 @@ def map_data(all_n, supply, geo):
                 c = geo.get(key)
                 if nm and c and key not in seen:
                     seen.add(key); pts.append({"id": n["id"], "y": c[0], "x": c[1], "a": nm, "k": "d"})
-    G.write("data/map.json", json.dumps({"items": json.loads(open(os.path.join(G.DATA, "list.json"), encoding="utf-8").read())["items"], "pts": pts},
-                                        ensure_ascii=False, separators=(",", ":")))
-    return pts
+    G.write("data/map.json", json.dumps({"items": rows, "pts": pts}, ensure_ascii=False, separators=(",", ":")))
+    by = {}
+    for p in pts: by.setdefault(p["id"], []).append(p)
+    return by
 
 def map_page():
     body = f"""<h1>공공주택 지도</h1>
