@@ -11,6 +11,7 @@ import os, sys, json, re, time, datetime as dt, urllib.request, urllib.parse, ur
 sys.path.insert(0, os.path.dirname(__file__))
 from tpl import page, esc, u, full
 from config import SITE, BASE, INDEX, NAME, SLOGAN, CONTACT
+import config as C
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 if "--out" in sys.argv:   # 미리보기용 출력 폴더 (저장소를 더럽히지 않음)
@@ -435,7 +436,7 @@ def home_page(all_n, supply, type_counts, region_counts, top_news=()):
 </ul></section>
 """
     org = {"@context": "https://schema.org", "@type": "Organization", "name": NAME, "url": full("/"),
-           "description": "청년·신혼부부를 위한 공공임대·공공분양 공고 모아보기 서비스"}
+           "description": "청년·신혼부부를 위한 공공임대·공공분양 공고 모아보기 서비스", "sameAs": [C.KAKAO_CH]}
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "alternateName": ["jibitda", "집있다 공공임대"], "url": full("/"), "inLanguage": "ko-KR"}
     page(ROOT, "/", title, desc, body, [], [org, web], og_type="website", updated=UPDATED, home=True, head=ui.map_head())
 

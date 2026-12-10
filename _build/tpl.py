@@ -92,8 +92,8 @@ def page(root, path, title, desc, body, crumbs, jsonld=None, og_type="article", 
 {body}
 </main>
 <section class="alarm"><div class="wrap">
-<div><b>내 조건에 맞는 공고, 카카오톡으로 알려드릴게요</b><p>지역·유형을 고르면 새 공고와 마감 임박 소식을 보내드립니다. (준비 중)</p></div>
-<span class="soon">곧 오픈</span>
+<div><b>새 공고 소식, 카카오톡으로 받아보세요</b><p>집있다 카카오톡 채널을 추가하면 새 공고와 마감 임박 소식을 보내드려요. 지역·유형별 맞춤 알림도 곧 열려요.</p></div>
+<a class="soon" href="{C.KAKAO_CH}/friend" target="_blank" rel="noopener" style="text-decoration:none;white-space:nowrap">카카오톡 채널 추가</a>
 </div></section>
 <footer class="ft"><div class="wrap">
 <p class="ftl"><a class="logo" href="{u('/')}">{MARK}<b>{NAME}</b></a> <span>{SLOGAN} · 공공임대·공공분양 공고 모아보기</span></p>
