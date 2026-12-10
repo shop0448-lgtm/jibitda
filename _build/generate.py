@@ -200,7 +200,7 @@ def norm(raw, first_seen):
             "region_nm": g("CNP_CD_NM"), "post": iso(pdate(g("PAN_NT_ST_DT")) or pdate(g("PAN_DT"))), "close": iso(pdate(g("CLSG_DT"))),
             "status": g("PAN_SS"), "url": g("DTL_URL"), "url_m": g("DTL_URL_MOB"), "spl": g("SPL_INF_TP_CD"),
             "ccr": g("CCR_CNNT_SYS_DS_CD"), "upp_cd": g("UPP_AIS_TP_CD"), "ais_cd": g("AIS_TP_CD"),
-            "agency": g("AGENCY") or "LH", "first_seen": first_seen, "last_seen": TODAY.isoformat()}
+            "agency": g("AGENCY") or "LH", "aply": g("APLY_PRD"), "ann": iso(pdate(g("ANN_DT"))), "first_seen": first_seen, "last_seen": TODAY.isoformat()}
 
 # ───────────────────────── 계산 ─────────────────────────
 def close_d(n): return pdate(n.get("close"))
@@ -211,7 +211,7 @@ def is_open(n):
     if c and c < TODAY: return False
     if "마감" in (n.get("status") or ""): return False
     if not c and n.get("agency", "LH") != "LH":        # 마감일 모르는 SH·GH 공고: 게시 45일 지나면 마감으로 봄
-        p = post_d(n)
+        p = post_d(n) or pdate(n.get("first_seen"))
         return bool(p and (TODAY - p).days <= 45)
     return True
 
@@ -344,6 +344,8 @@ def notice_page(n, sp, all_n, supply, pts=None):
         boxes.append(("월 임대료", rent or "공고문 참조", "주택형별 범위"))
     elif sale:
         boxes.append(("분양가", sale, "주택형별 범위"))
+    if n.get("aply"): boxes.insert(1, ("신청 기간", n["aply"].replace("-", ".").replace("2026.", "").replace("2027.", ""), "인터넷·모바일 접수"))
+    if n.get("ann"): boxes.append(("발표일", kdate(pdate(n["ann"])), "당첨·서류심사 발표"))
     boxes.append(("지역", n.get("region_nm") or rname, f"공급기관 {ag}"))
     box_html = '<div class="kbox">' + "".join(f'<div><span>{esc(a)}</span><b>{esc(b)}</b><small>{esc(cc)}</small></div>' for a, b, cc in boxes) + "</div>"
     prog = ""
@@ -486,8 +488,8 @@ def main():
         import sources
         try: raw += sources.fetch_sh(sys.modules[__name__])
         except Exception as e: print("SH 수집 오류:", e)
-        try: sources.probe_gh(sys.modules[__name__])
-        except Exception as e: print("GH 확인 오류:", e)
+        try: raw += sources.fetch_gh(sys.modules[__name__])
+        except Exception as e: print("GH 수집 오류:", e)
     if not sample and not raw and not store:
         print("공고를 하나도 받지 못했습니다. 인증키(APPLYHOME_KEY)와 LH API 활용신청을 확인하세요."); sys.exit(1)
     for r in raw:
