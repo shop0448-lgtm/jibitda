@@ -5262,6 +5262,33 @@
 }
 ]
 },
+"0000061218": {
+"fetched": "2026-12-10",
+"lists": [
+{
+"cols": {
+"BZDT_NM": "단지명",
+"HTY_NM": "주택형",
+"RSDN_DDO_AR": "전용면적(㎡)",
+"SIL_AMT": "평균분양가격(원)",
+"SIL_HSH_CNT": "금회공급세대수",
+"SPL_AR": "공급면적",
+"TOT_HSH_CNT": "세대수"
+},
+"rows": [
+{
+"BZDT_NM": "화성동탄2 C-27",
+"HTY_NM": "59.6300A",
+"RSDN_DDO_AR": "59.63",
+"SIL_AMT": "386720000",
+"SIL_HSH_CNT": "90",
+"SPL_AR": "84.9674",
+"TOT_HSH_CNT": "90"
+}
+]
+}
+]
+},
 "0000061221": {
 "fetched": "2026-12-10",
 "lists": [
@@ -84020,6 +84047,85 @@
 "RFE": "공고문 참조",
 "SBD_LGO_NM": "김제하동 고령자용 국민임대주택",
 "SPL_AR": "75.7401"
+}
+]
+}
+]
+},
+"2015122300021186": {
+"fetched": "2026-12-10",
+"lists": [
+{
+"cols": {
+"CNP_NM": "지자체명",
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SX_PP_DS_NM": "전용여부"
+},
+"rows": [
+{
+"CNP_NM": "대전광역시",
+"DNG_HS_ADR": "대전 동구(홍도동,용운동,자양동,가양동,용전동)",
+"LTR_SPL_RMNO": "40",
+"QUP_CNT": "80",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "대전광역시",
+"DNG_HS_ADR": "대전 중구(용두동,오류동,중촌동,대사동 외)",
+"LTR_SPL_RMNO": "36",
+"QUP_CNT": "72",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "대전광역시",
+"DNG_HS_ADR": "대전 서구(둔산동, 만년동, 탄방동, 용문동, 도마동 외)",
+"LTR_SPL_RMNO": "109",
+"QUP_CNT": "218",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "대전광역시",
+"DNG_HS_ADR": "대전 유성구(봉명동,도룡동,구암동,장대동)",
+"LTR_SPL_RMNO": "22",
+"QUP_CNT": "44",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "대전광역시",
+"DNG_HS_ADR": "대전 대덕구(중리동,오정동,덕암동)",
+"LTR_SPL_RMNO": "11",
+"QUP_CNT": "22",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "충청남도",
+"DNG_HS_ADR": "충남 천안시 서북구(성정동,불당동,두정동)",
+"LTR_SPL_RMNO": "8",
+"QUP_CNT": "16",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "충청남도",
+"DNG_HS_ADR": "충남 천안시 동남구(신방동,신부동,원성동)",
+"LTR_SPL_RMNO": "25",
+"QUP_CNT": "50",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "충청남도",
+"DNG_HS_ADR": "충남 아산시(온천동,용화동)",
+"LTR_SPL_RMNO": "8",
+"QUP_CNT": "16",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "충청남도",
+"DNG_HS_ADR": "충남 논산(내동)",
+"LTR_SPL_RMNO": "9",
+"QUP_CNT": "18",
+"SX_PP_DS_NM": "해당없음"
 }
 ]
 }
