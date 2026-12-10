@@ -200,7 +200,7 @@ def norm(raw, first_seen):
             "region_nm": g("CNP_CD_NM"), "post": iso(pdate(g("PAN_NT_ST_DT")) or pdate(g("PAN_DT"))), "close": iso(pdate(g("CLSG_DT"))),
             "status": g("PAN_SS"), "url": g("DTL_URL"), "url_m": g("DTL_URL_MOB"), "spl": g("SPL_INF_TP_CD"),
             "ccr": g("CCR_CNNT_SYS_DS_CD"), "upp_cd": g("UPP_AIS_TP_CD"), "ais_cd": g("AIS_TP_CD"),
-            "first_seen": first_seen, "last_seen": TODAY.isoformat()}
+            "agency": g("AGENCY") or "LH", "first_seen": first_seen, "last_seen": TODAY.isoformat()}
 
 # ───────────────────────── 계산 ─────────────────────────
 def close_d(n): return pdate(n.get("close"))
@@ -209,7 +209,16 @@ def post_d(n): return pdate(n.get("post"))
 def is_open(n):
     c = close_d(n)
     if c and c < TODAY: return False
-    return "마감" not in (n.get("status") or "")
+    if "마감" in (n.get("status") or ""): return False
+    if not c and n.get("agency", "LH") != "LH":        # 마감일 모르는 SH·GH 공고: 게시 45일 지나면 마감으로 봄
+        p = post_d(n)
+        return bool(p and (TODAY - p).days <= 45)
+    return True
+
+AGENCY = {"LH": ("LH 한국토지주택공사", "LH청약플러스(apply.lh.or.kr)", "LH"),
+          "SH": ("SH 서울주택도시공사", "SH 인터넷청약시스템(i-sh.co.kr)", "SH"),
+          "GH": ("GH 경기주택도시공사", "GH 청약센터(apply.gh.or.kr)", "GH")}
+def agency(n): return AGENCY.get(n.get("agency", "LH"), AGENCY["LH"])
 
 def dday(n):
     c = close_d(n)
@@ -319,19 +328,23 @@ def notice_page(n, sp, all_n, supply, pts=None):
     tname, rname = TYPE_NAME[n["type"]], REGION_NAME[n["region"]]
     tot = supply_total(sp)
     nm_ = n["name"]                               # 제목 고정: D-day·건수는 제목에 넣지 않음
-    title = f'{nm_} 일정·임대료·자격' if nm_.endswith("모집") else f'{nm_} 모집 일정·임대료·자격'
-    desc = (f'{rname} {tname}' + (f' · 접수 마감 {c.month}.{c.day}({"월화수목금토일"[c.weekday()]})' if c else '') +
-            (f' · 공급 {tot}' if tot else '') + '. 주택형별 보증금·월세, 신청 자격, 신청 방법과 LH 공고 원문을 확인하세요.')
+    title = f'{nm_} 일정·임대료·자격' if re.search(r"모집\s*(공고)?(\(.*\))?$", nm_) else f'{nm_} 모집 일정·임대료·자격'
+    if DUP_NAMES.get(nm_, 0) > 1 and p:          # 같은 이름으로 다시 나온 공고는 게시일로 구분
+        same_day = DUP_NAMES.get((nm_, n.get("post")), 0) > 1
+        title = f'{nm_} ({p.year % 100}.{p.month:02d}.{p.day:02d} 게시{" #" + n["id"][-4:] if same_day else ""}) 일정·임대료·자격'
+    ag_name, ag_site, ag = agency(n)
+    desc = (f'{ag} {rname} {tname}' + (f' · 접수 마감 {c.month}.{c.day}({"월화수목금토일"[c.weekday()]})' if c else '') +
+            (f' · 공급 {tot}' if tot else '') + f'. 주택형별 보증금·월세, 신청 자격, 신청 방법과 {ag} 공고 원문을 확인하세요.')
     dep = ui.money_range(sp, ("보증금",)); rent = ui.money_range(sp, ("월임대료", "임대료(월", "월세"))
     sale = ui.money_range(sp, ("분양가", "공급금액", "공급가"))
     d = dday(n)
-    boxes = [("접수 마감", kdate(c), dday_txt(n) if d is not None else status_txt(n)), ("공급 규모", tot or "공고문 참조", tname)]
+    boxes = [("접수 마감", kdate(c) if c else "공고문 참조", dday_txt(n) if d is not None else status_txt(n)), ("공급 규모", tot or "공고문 참조", tname)]
     if dep or rent:
         boxes.append(("임대보증금", dep or "공고문 참조", "주택형별 범위"))
         boxes.append(("월 임대료", rent or "공고문 참조", "주택형별 범위"))
     elif sale:
         boxes.append(("분양가", sale, "주택형별 범위"))
-    boxes.append(("지역", n.get("region_nm") or rname, "공급기관 LH"))
+    boxes.append(("지역", n.get("region_nm") or rname, f"공급기관 {ag}"))
     box_html = '<div class="kbox">' + "".join(f'<div><span>{esc(a)}</span><b>{esc(b)}</b><small>{esc(cc)}</small></div>' for a, b, cc in boxes) + "</div>"
     prog = ""
     if p and c and c >= p:
@@ -341,9 +354,9 @@ def notice_page(n, sp, all_n, supply, pts=None):
     tg = "".join(f'<a class="tag" href="{u("/target/" + t + "/")}">{esc(TARGET_NAME[t])}</a>' for t in n["targets"])
     link = n.get("url") or "https://apply.lh.or.kr/"
     qas = [
-        (f'{n["name"]} 신청은 어디서 하나요?', "LH청약플러스(apply.lh.or.kr)에서 인터넷·모바일로 신청합니다. 고령자 등 정보취약계층은 공고문에 안내된 현장 접수가 가능한 경우가 있습니다."),
-        (f'{n["name"]} 접수 마감일은 언제인가요?', (f"LH 데이터 기준 접수 마감일은 {kdate(c)}입니다." if c else "마감일은 공고 원문에서 확인하세요.") + " 일정은 정정공고로 바뀔 수 있으니 신청 전 원문을 꼭 확인하세요."),
-        ("소득·자산 등 자격 조건은 어디서 확인하나요?", f"{tname}의 소득·자산·무주택 기준과 우선순위는 공고마다 다르며 공고문(PDF)에 자세히 나와 있습니다. {NAME}의 유형 안내와 함께 LH 공고 원문을 확인하세요."),
+        (f'{n["name"]} 신청은 어디서 하나요?', f"{ag_site}에서 인터넷·모바일로 신청합니다. 고령자 등 정보취약계층은 공고문에 안내된 현장 접수가 가능한 경우가 있습니다."),
+        (f'{n["name"]} 접수 마감일은 언제인가요?', (f"{ag} 데이터 기준 접수 마감일은 {kdate(c)}입니다." if c else "접수 일정은 공고 원문에서 확인하세요.") + " 일정은 정정공고로 바뀔 수 있으니 신청 전 원문을 꼭 확인하세요."),
+        ("소득·자산 등 자격 조건은 어디서 확인하나요?", f"{tname}의 소득·자산·무주택 기준과 우선순위는 공고마다 다르며 공고문(PDF)에 자세히 나와 있습니다. {NAME}의 유형 안내와 함께 {ag} 공고 원문을 확인하세요."),
     ]
     same_r = sorted([x for x in all_n if x["region"] == n["region"] and x["id"] != n["id"] and is_open(x)], key=sort_key)[:6]
     same_t = sorted([x for x in all_n if x["type"] == n["type"] and x["id"] != n["id"] and is_open(x)], key=sort_key)[:6]
@@ -354,16 +367,16 @@ def notice_page(n, sp, all_n, supply, pts=None):
 <article class="notice" style="--tc:{ui.tcolor(n['type'])}">
 <div class="nhead"><span class="ti big">{ui.ticon(n['type'])}</span>{badge(n)}<span class="chip">{esc(tname)}</span><span class="chip">{esc(rname)}</span>{tg}</div>
 <h1>{esc(n["name"])}</h1>
-<p class="lead">{esc(rname)} 지역 {esc(tname)} 공고입니다. 접수 마감은 <b>{esc(kdate(c))}</b>{(" (" + esc(dday_txt(n)) + ")") if d is not None else ""}이며, 신청은 LH청약플러스에서 합니다.</p>
+<p class="lead">{esc(ag)}가 공급하는 {esc(rname)} 지역 {esc(tname)} 공고입니다. {("접수 마감은 <b>" + esc(kdate(c)) + "</b>" + ((" (" + esc(dday_txt(n)) + ")") if d is not None else "") + "이며, ") if c else ""}신청은 {esc(ag_site)}에서 합니다.</p>
 {box_html}{prog}
-<p class="go"><a class="btn" href="{esc(link)}" target="_blank" rel="noopener">LH 공고 원문 보기 · 신청하기</a> <button type="button" class="btn ghost save" data-save="{esc(n["id"])}">☆ 관심 공고 저장</button></p>
+<p class="go"><a class="btn" href="{esc(link)}" target="_blank" rel="noopener">{esc(ag)} 공고 원문 보기 · 신청하기</a> <button type="button" class="btn ghost save" data-save="{esc(n["id"])}">☆ 관심 공고 저장</button></p>
 <section class="sec"><h2>공급 정보</h2>{supply_html(sp)}</section>
 {mp}
 <section class="sec"><h2>{esc(tname)}란?</h2><p>{esc(TYPE_DESC[n["type"]])}</p><p><a href="{u("/guide/" + n["type"] + "/")}">{esc(tname)} 자격·소득·신청 방법 가이드 →</a><br><a href="{u("/type/" + n["type"] + "/")}">{esc(tname)} 공고 모두 보기 →</a></p></section>
 {faq_html(qas)}
 {('<section class="sec"><h2>' + esc(rname) + ' 다른 공고</h2>' + card_list(same_r, supply) + '</section>') if same_r else ''}
 {('<section class="sec"><h2>다른 ' + esc(tname) + ' 공고</h2>' + card_list(same_t, supply) + '</section>') if same_t else ''}
-<p class="note">이 페이지는 LH 공공데이터를 자동으로 정리한 것입니다. 실제 신청 자격과 일정은 반드시 공고 원문을 기준으로 확인하세요. 데이터 기준 {UPDATED}.</p>
+<p class="note">이 페이지는 {esc(ag)} 공개 자료를 자동으로 정리한 것입니다. 실제 신청 자격과 일정은 반드시 공고 원문을 기준으로 확인하세요. 데이터 기준 {UPDATED}.</p>
 </article>"""
     page(ROOT, f'/notice/{n["id"]}/', title, desc, body,
          [(tname, f'/type/{n["type"]}/'), (n["name"], f'/notice/{n["id"]}/')], [faq_ld(qas)], updated=UPDATED,
@@ -382,7 +395,7 @@ def hub_page(path, title, desc, intro, links, crumbs):
             "".join(f'<li><a href="{u(h)}"><b>{esc(n)}</b><span>{esc(s)}</span></a></li>' for n, h, s in links) + "</ul>")
     page(ROOT, path, title, desc, body, crumbs, og_type="website", updated=UPDATED)
 
-def home_page(all_n, supply, type_counts, region_counts):
+def home_page(all_n, supply, type_counts, region_counts, top_news=()):
     import ui
     op = sorted([n for n in all_n if is_open(n)], key=sort_key)
     soon = [n for n in op if dday(n) is not None and dday(n) <= 7][:6]
@@ -407,6 +420,7 @@ def home_page(all_n, supply, type_counts, region_counts):
 <div><div class="sh"><h2>🗺️ 공공주택 지도</h2><a href="{u('/map/')}">크게 보기 →</a></div>{ui.map_box(src="/data/map.json", height=380, link=False)}</div>
 </section>
 <section class="sec"><div class="sh"><h2>새로 올라온 공고</h2><a href="{u('/list/')}">전체 공고 →</a></div>{ui.card_list(sys.modules[__name__], new, supply, cols="g3")}</section>
+{('<section class="sec"><div class="sh"><h2>📰 오늘의 공공주택 뉴스</h2><a href="' + u('/news/') + '">뉴스 더 보기 →</a></div><ul class="hnews">' + "".join(f'<li><a href="{esc(x["url"])}" target="_blank" rel="noopener nofollow"><b>{esc(x["title"])}</b><span>{esc(x.get("desc", "")[:90])}</span><small>{esc(x["src"])} · {esc(x["date"][:10])}</small></a></li>' for x in top_news) + '</ul></section>') if top_news else ''}
 <section class="sec"><h2>유형별 공고</h2>{ui.type_tiles(sys.modules[__name__], type_counts)}</section>
 <section class="sec"><h2>지역별 공고</h2>{ui.region_tiles(sys.modules[__name__], region_counts)}</section>
 <section class="sec tools"><h2>도움이 되는 도구</h2><ul class="grid">
@@ -431,7 +445,7 @@ def static_pages():
 <li>공고를 지역·유형(행복주택, 매입임대, 전세임대, 공공분양 등)·대상(청년, 신혼부부 등)별로 정리하고, 마감 임박 공고를 따로 보여줍니다.</li>
 <li>신청은 대신하지 않습니다. 모든 공고에는 LH 공고 원문 링크가 있으며, 신청은 각 기관 청약 사이트에서만 가능합니다.</li>
 </ul></section>
-<section class="sec"><h2>데이터 출처</h2><p>한국토지주택공사 분양임대공고문 조회 서비스, 분양임대공고별 공급정보 조회 서비스 (공공데이터포털). SH·GH 등 다른 기관 공고는 순차적으로 추가할 예정입니다.</p></section>
+<section class="sec"><h2>데이터 출처</h2><p>한국토지주택공사 분양임대공고문 조회 서비스, 분양임대공고별 공급정보 조회 서비스 (공공데이터포털), 서울주거포털(서울시) SH 임대·분양 공고 목록. GH 등 다른 기관 공고는 순차적으로 추가할 예정입니다.</p></section>
 <section class="sec"><h2>운영자</h2><p>제이에이치기획 · 대표 하진훈 · 사업자등록번호 504-28-48757</p></section>"""
     page(ROOT, "/about/", f"{NAME} 서비스 소개", f"{NAME}은 LH 공공임대·공공분양 공고를 지역·유형·대상별로 모아 보여주는 정보 서비스입니다.", about,
          [("서비스 소개", "/about/")], updated=UPDATED)
@@ -450,8 +464,11 @@ def write(path, text):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w", encoding="utf-8") as f: f.write(text)
 
+LASTMOD = {}    # 주소별 실제 수정일 (없으면 오늘)
+DUP_NAMES = {}  # 같은 공고명 개수
+
 def finish(paths):
-    urls = "".join(f"<url><loc>{full(p)}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>\n" for p in sorted(set(paths)))
+    urls = "".join(f"<url><loc>{full(p)}</loc><lastmod>{LASTMOD.get(p, TODAY.isoformat())}</lastmod></url>\n" for p in sorted(set(paths)))
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     write("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + full("/sitemap.xml") + "\n")
     write("404.html", f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>페이지를 찾을 수 없습니다 | {NAME}</title><link rel="stylesheet" href="{u("/assets/site.css")}"></head><body><main class="wrap pw"><h1>페이지를 찾을 수 없습니다</h1><p class="lead">주소가 바뀌었거나 없는 페이지입니다.</p><p class="go"><a class="btn" href="{u("/")}">{NAME} 홈으로</a> <a class="btn ghost" href="{u("/list/")}">전체 공고</a></p></main></body></html>')
@@ -465,6 +482,12 @@ def main():
     supply = jload(SUPPLY_PATH, {})
 
     raw = sample["notices"] if sample else fetch_notices()
+    if not sample:
+        import sources
+        try: raw += sources.fetch_sh(sys.modules[__name__])
+        except Exception as e: print("SH 수집 오류:", e)
+        try: sources.probe_gh(sys.modules[__name__])
+        except Exception as e: print("GH 확인 오류:", e)
     if not sample and not raw and not store:
         print("공고를 하나도 받지 못했습니다. 인증키(APPLYHOME_KEY)와 LH API 활용신청을 확인하세요."); sys.exit(1)
     for r in raw:
@@ -504,8 +527,13 @@ def main():
     rows = X.export_list(all_n, supply)
     pts_by = X2.map_data(all_n, supply, geo, rows)
 
+    for n in all_n:
+        DUP_NAMES[n["name"]] = DUP_NAMES.get(n["name"], 0) + 1
+        DUP_NAMES[(n["name"], n.get("post"))] = DUP_NAMES.get((n["name"], n.get("post")), 0) + 1
     paths = ["/", "/about/", "/privacy/"]
     for n in all_n:
+        if not is_open(n):
+            LASTMOD[f'/notice/{n["id"]}/'] = (close_d(n) or post_d(n) or TODAY).isoformat()
         notice_page(n, supply.get(n["id"]), all_n, supply, pts_by.get(n["id"])); paths.append(f'/notice/{n["id"]}/')
 
     filt = ('<div class="filters" id="flt"><input id="fq" class="fq" type="search" placeholder="공고명·단지명·지역으로 검색" aria-label="공고 검색">'
@@ -556,7 +584,8 @@ def main():
     paths += X.guide_pages(all_n, supply, X2.howto_links())
     paths.append(X.check_page())
     X.saved_page()
-    paths.append(X.news_page(offline=bool(sample)))
+    np_, top_news = X.news_page(offline=bool(sample), all_n=all_n, supply=supply)
+    paths.append(np_)
     policy = X2.fetch_policy(offline=bool(sample))
     paths += X2.policy_pages(policy)
     paths += X2.weekly_reports(all_n, supply, policy)
@@ -567,7 +596,7 @@ def main():
     paths.append(X2.map_page())
     X.llms(all_n, supply)
 
-    home_page(all_n, supply, type_counts, sorted(region_counts, key=lambda x: -x[1]))
+    home_page(all_n, supply, type_counts, sorted(region_counts, key=lambda x: -x[1]), top_news)
     static_pages()
     finish(paths)
     print("페이지 생성:", len(paths), "개 · 공고", len(all_n), "건 · 진행 중", sum(1 for n in all_n if is_open(n)), "건")

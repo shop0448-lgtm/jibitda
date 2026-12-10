@@ -151,3 +151,13 @@
     out.scrollIntoView({ behavior: "smooth" });
   });
 })();
+
+/* 뉴스 주제 탭 */
+(function () {
+  var t = document.querySelector(".ntabs"); if (!t) return;
+  t.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    t.querySelectorAll("button").forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on");
+    document.querySelectorAll(".nitem").forEach(function (li) { li.style.display = !b.dataset.v || li.dataset.tp === b.dataset.v ? "" : "none"; });
+  });
+})();

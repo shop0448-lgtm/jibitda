@@ -194,3 +194,17 @@ button.save.on{background:#fef3c7;border-color:#d97706;color:#92400e}
 .fq{width:100%;font-size:16px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;font-family:inherit}
 @media (max-width:900px){.hero2{grid-template-columns:1fr}.cards2.g3{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
 @media (max-width:640px){.hero2{padding:22px 18px}.hero2 h1{font-size:24px}.cards2.g3,#flt~.sec .cards2,.sec .cards2:not(.g3){grid-template-columns:1fr}.stats b{font-size:24px}}
+/* 4차: 뉴스 */
+.ntabs{margin:10px 0 14px}
+.news2{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.nitem{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.nt{font-weight:700;font-size:16.5px;color:var(--ink);text-decoration:none;line-height:1.45}.nt:hover{color:var(--brand)}
+.nd{margin:6px 0 8px;color:var(--sub);font-size:14.5px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nf{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13.5px}
+.nmore{font-weight:700;text-decoration:none}.nrel{margin-left:auto;background:var(--brand2);color:var(--brand);text-decoration:none;font-weight:700;border-radius:999px;padding:3px 10px}
+.hnews{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.hnews a{display:flex;flex-direction:column;gap:6px;height:100%;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.hnews b{font-size:15.5px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hnews span{font-size:13.5px;color:var(--sub);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hnews small{margin-top:auto;font-size:12.5px;color:var(--sub)}
+@media (max-width:900px){.hnews{grid-template-columns:1fr}}

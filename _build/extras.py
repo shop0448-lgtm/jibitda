@@ -177,36 +177,63 @@ def _outlet(url):
     host = urllib.parse.urlparse(url or "").netloc.lower()
     return re.sub(r"^(www|m|news|biz)\.", "", host).split(":")[0]
 
-def news_page(offline=False):
+NEWS_TOPIC = [("happy", "행복주택", ["행복주택"]), ("buy", "매입임대", ["매입임대", "매입"]), ("jeonse", "전세임대", ["전세임대", "든든전세", "전세"]),
+              ("sale", "공공분양", ["공공분양", "뉴홈", "사전청약", "신혼희망", "분양"]), ("youth", "청년·신혼 주거", ["청년", "신혼", "신생아"]),
+              ("etc", "공공임대 일반", [])]
+
+def news_topic(x):
+    t = x.get("title", "") + " " + x.get("desc", "")
+    for slug, _, words in NEWS_TOPIC:
+        if words and any(w in t for w in words): return slug
+    return "etc"
+
+def news_page(offline=False, all_n=None, supply=None):
     db = _load("news.json", {})
     cid, sec = os.environ.get("NAVER_CLIENT_ID"), os.environ.get("NAVER_CLIENT_SECRET")
     if cid and sec and not offline:
         for q in NEWS_Q:
             t = _get(NAVER + "news?" + urllib.parse.urlencode({"query": q, "display": 30, "sort": "date"}),
-                     {"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": sec})
+                     {"X-NCP-APIGW-API-KEY-ID": cid.strip(), "X-NCP-APIGW-API-KEY": sec.strip()})
             try: items = json.loads(t).get("items") or []
             except Exception: items = []
             for it in items:
                 url = it.get("originallink") or it.get("link")
                 title = _strip(it.get("title"))
-                if not url or url in db or not HOUSE_RE.search(title): continue
+                if not url or not HOUSE_RE.search(title): continue
+                old = db.get(url, {})
+                if old and old.get("desc"): continue
                 try: p = dt.datetime.strptime(it.get("pubDate", ""), "%a, %d %b %Y %H:%M:%S %z").astimezone(G.KST).strftime("%Y-%m-%d %H:%M")
-                except Exception: p = ""
-                db[url] = {"url": url, "title": title, "src": _outlet(url), "date": p, "q": q}
+                except Exception: p = old.get("date", "")
+                db[url] = {"url": url, "title": title, "desc": _strip(it.get("description"))[:180], "src": _outlet(url), "date": p, "q": q}
             time.sleep(0.15)
         keep = sorted(db.values(), key=lambda x: x["date"], reverse=True)[:300]
         db = {x["url"]: x for x in keep}
         _save("news.json", db)
     news = sorted(db.values(), key=lambda x: x["date"], reverse=True)
-    lis = "".join(f'<li><a href="{esc(x["url"])}" target="_blank" rel="noopener nofollow">{esc(x["title"])}</a>'
-                  f'<span class="meta">{esc(x["src"])} · {esc(x["date"][:10])} · {esc(x["q"])}</span></li>' for x in news[:120])
-    lst = f'<ul class="news">{lis}</ul>' if lis else '<p class="empty">뉴스를 모으는 중입니다. 다음 업데이트 때 표시됩니다.</p>'
-    body = (f'<h1>공공임대·공공분양 뉴스</h1><p class="lead">행복주택·매입임대·전세임대·공공분양 관련 최신 기사를 모았습니다. 제목을 누르면 언론사 원문으로 이동합니다.</p>'
+    for x in news: x["tp"] = news_topic(x)
+    op = [n for n in (all_n or []) if G.is_open(n)]
+    tabs = '<div class="chips ntabs"><button type="button" class="on" data-v="">전체</button>' + "".join(
+        f'<button type="button" data-v="{s}">{esc(nm)}</button>' for s, nm, _ in NEWS_TOPIC if any(x["tp"] == s for x in news)) + "</div>"
+    def rel(slug):
+        if slug in G.TYPE_NAME:
+            c = sum(1 for n in op if n["type"] == slug)
+            return f'<a class="nrel" href="{u("/type/" + slug + "/")}">진행 중인 {esc(G.TYPE_NAME[slug])} 공고 {c}건 →</a>' if c else ""
+        if slug == "youth":
+            c = sum(1 for n in op if "youth" in n["targets"])
+            return f'<a class="nrel" href="{u("/target/youth/")}">청년이 신청할 수 있는 공고 {c}건 →</a>' if c else ""
+        return f'<a class="nrel" href="{u("/list/")}">진행 중인 공고 {len(op)}건 →</a>'
+    lis = "".join(
+        f'<li class="nitem" data-tp="{x["tp"]}"><a class="nt" href="{esc(x["url"])}" target="_blank" rel="noopener nofollow">{esc(x["title"])}</a>'
+        + (f'<p class="nd">{esc(x["desc"])}</p>' if x.get("desc") else "")
+        + f'<div class="nf"><span class="meta">{esc(x["src"])} · {esc(x["date"][:10])}</span>'
+        f'<a class="nmore" href="{esc(x["url"])}" target="_blank" rel="noopener nofollow">원문 보기 →</a>{rel(x["tp"])}</div></li>' for x in news[:120])
+    lst = f'{tabs}<ul class="news2">{lis}</ul>' if lis else '<p class="empty">뉴스를 모으는 중입니다. 다음 업데이트 때 표시됩니다.</p>'
+    body = (f'<h1>공공임대·공공분양 뉴스</h1><p class="lead">행복주택·매입임대·전세임대·공공분양 관련 최신 기사를 주제별로 모았습니다. 기사 요약을 보고, 더 읽을 때는 언론사 원문으로 이동하세요.</p>'
             f'<p class="more"><a href="{u("/news/policy/")}">정부 정책 소식(정책브리핑) →</a> · <a href="{u("/report/")}">주간 리포트 →</a></p>'
-            f'{lst}<p class="note">출처: 네이버 뉴스 검색. 기사 저작권은 각 언론사에 있습니다.</p>')
-    page(G.ROOT, "/news/", "공공임대·공공분양 뉴스", "행복주택·매입임대·전세임대·공공분양·신혼희망타운 관련 최신 뉴스 모음.", body,
+            f'{lst}<p class="note">출처: 네이버 뉴스 검색 API. 요약은 검색 결과로 제공되는 기사 발췌이며, 기사 저작권은 각 언론사에 있습니다.</p>')
+    page(G.ROOT, "/news/", "공공임대·공공분양 뉴스", "행복주택·매입임대·전세임대·공공분양·신혼희망타운 관련 최신 뉴스를 주제별 요약으로 모았습니다.", body,
          [("뉴스", "/news/")], og_type="website", updated=G.UPDATED)
-    return "/news/"
+    return "/news/", news[:3]
 
 # ───────────── 8) llms.txt (AI 검색용 요약) ─────────────
 def llms(all_n, supply):

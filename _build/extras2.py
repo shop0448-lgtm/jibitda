@@ -301,6 +301,7 @@ def policy_pages(items):
                 f'<p class="more"><a href="{u(sub)}">← 정책 소식 목록</a> · <a href="{u("/list/")}">진행 중인 공고 보기 →</a></p></article>')
         ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": p["title"][:110], "datePublished": p["date"], "inLanguage": "ko-KR",
               "isBasedOn": p["url"], "publisher": {"@type": "Organization", "name": NAME}}
+        G.LASTMOD[path] = p["date"]
         page(G.ROOT, path, p["title"], _plain(p["sub"] or p["body"], 150), body, [("뉴스", "/news/"), ("정책 소식", sub), (p["title"][:20], path)], [ld], updated=G.UPDATED)
         paths.append(path)
     return paths
@@ -336,6 +337,7 @@ def weekly_reports(all_n, supply, policy):
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": f"공공임대 주간 리포트 ({label})", "datePublished": mon.isoformat(),
               "dateModified": min(sun, G.TODAY).isoformat(), "inLanguage": "ko-KR", "author": {"@type": "Organization", "name": NAME},
               "publisher": {"@type": "Organization", "name": NAME}, "mainEntityOfPage": full(path)}
+        if sun < G.TODAY: G.LASTMOD[path] = sun.isoformat()
         page(G.ROOT, path, f"공공임대 주간 리포트 {y}년 {w}주차", f"{label} 새로 나온 LH 공공임대·공공분양 공고 {len(posted)}건과 다음 주 마감 공고 {len(closing)}건 정리.",
              body, [("주간 리포트", "/report/"), (f"{y}년 {w}주차", path)], [ld], updated=G.UPDATED)
         paths.append(path); links.append((label, path, f"새 공고 {len(posted)}건"))
