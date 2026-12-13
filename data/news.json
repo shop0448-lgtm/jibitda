@@ -335,6 +335,14 @@
 "title": "SH, 건설현장 8곳·노후 임대단지 동절기 특별안전점검",
 "url": "http://www.srtimes.kr/news/articleView.html?idxno=220022"
 },
+"http://www.srtimes.kr/news/articleView.html?idxno=220186": {
+"date": "2026-12-13 20:04",
+"desc": "13일 부동산 전문 리서치업체 리얼투데이에 따르면 다음 주에는 전국 8곳에서 총 1,821가구(조합원 취소분·민간임대·공공분양주택·통합공공임대 고령자복지주택 포함, 행복주택 제외)가 청약 접수를 받는다. 이 중...",
+"q": "행복주택",
+"src": "srtimes.kr",
+"title": "[12월 셋째주 분양동향] 전국 1,821가구 청약…물량 91.8% 수도권 '쏠림...",
+"url": "http://www.srtimes.kr/news/articleView.html?idxno=220186"
+},
 "http://www.ttlnews.com/news/articleView.html?idxno=3171058": {
 "date": "2026-12-10 09:32",
 "desc": "정부 차원의 국책 지원 사업도 잇따르고 있다. 2023년 스마트그린산단 선정과 2024년 노후거점산단... 공장 청년 친화 리뉴얼과 특화 거리 조성 등 7개 테마 사업을 추진할 예정이다. 여기에 인근 강서구 명지...",
@@ -501,14 +509,6 @@
 "src": "cc.newdaily.co.kr",
 "title": "시골학교 옆 임대주택 '보금자리' 추적…교통대 김다희씨 우수논문상",
 "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/09/2026120950334.html"
-},
-"https://daily.hankooki.com/news/articleView.html?idxno=1432275": {
-"date": "2026-12-04 10:46",
-"desc": "당초 뉴:홈 나눔형(이익공유형)으로 계획됐던 해당 단지는 일반 공공분양으로 공급 방식이 변경됐다. 나눔형과 달리 주택 처분 과정에서 LH 환매나 시세차익 공유 의무가 없다는 점이 수요자들의 관심을 끈 것으로...",
-"q": "공공분양 뉴홈",
-"src": "daily.hankooki.com",
-"title": "한신공영 '왕숙 한신더휴 센텀' 청약열기 뜨거웠다…1만3000여건 접수",
-"url": "https://daily.hankooki.com/news/articleView.html?idxno=1432275"
 },
 "https://daily.hankooki.com/news/articleView.html?idxno=1434785": {
 "date": "2026-12-11 15:52",
@@ -1351,6 +1351,14 @@
 "src": "jemin.com",
 "title": "LH, 수도권 미분양 주택 매입 확대…조기 착공 시 기준가격 최대 100% 보...",
 "url": "https://www.jemin.com/news/articleView.html?idxno=851105"
+},
+"https://www.jemin.com/news/articleView.html?idxno=851679": {
+"date": "2026-12-13 19:18",
+"desc": "서울시는 준공과 입주 시점을 2027년 상반기로 조정했으며 청년 창업가와 기업 종사자의 주거비 부담을 줄이겠다는 목표다. 구체적인 모집 개시일이나 지원 자격, 임대 조건은 이번 발표에 포함되지 않았다. 사무공간...",
+"q": "청년 주거 지원",
+"src": "jemin.com",
+"title": "고려대 안암 캠퍼스타운 창업공간 재편…창업가 임대주택 12가구는 내년...",
+"url": "https://www.jemin.com/news/articleView.html?idxno=851679"
 },
 "https://www.jibs.co.kr/news/articles/articlesDetail/68475?feed=na": {
 "date": "2026-12-10 06:21",
@@ -2240,14 +2248,6 @@
 "src": "sportschosun.com",
 "title": "손예진, 244억 강남 빌딩 결국 일냈다..반년 공실 끝내고 피부과 통임대",
 "url": "https://www.sportschosun.com/entertainment/2026-12-12/202612120100073650005695"
-},
-"https://www.straightnews.co.kr/news/articleView.html?idxno=316986": {
-"date": "2026-12-04 15:04",
-"desc": "행복주택, 신혼희망타운 등 다양한 청년 주거 정책이 시행되고 있으나 주로 특정 생애 단계나 사업 유형 단위로 운영돼 연계가 제한적이라 보고 주거 전환권 제도를 고안한 것이다. 최초 입주 계약 시 부속약정을 체결해...",
-"q": "신혼희망타운",
-"src": "straightnews.co.kr",
-"title": "LH 청년 '링크 홈' 모델 개발…\"결혼·출산 때마다 주거전환권 보장\"",
-"url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316986"
 },
 "https://www.tfmedia.co.kr/news/article.html?no=209681": {
 "date": "2026-12-11 14:58",
