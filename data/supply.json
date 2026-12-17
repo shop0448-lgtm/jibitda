@@ -5290,7 +5290,7 @@
 ]
 },
 "0000061220": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-17",
 "lists": [
 {
 "cols": {
@@ -5483,7 +5483,7 @@
 "lists": []
 },
 "0000061230": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-17",
 "lists": [
 {
 "cols": {
@@ -5528,7 +5528,7 @@
 ]
 },
 "0000061232": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-17",
 "lists": [
 {
 "cols": {
@@ -5582,7 +5582,7 @@
 ]
 },
 "0000061233": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-17",
 "lists": [
 {
 "cols": {
@@ -84097,7 +84097,7 @@
 ]
 },
 "2015122300021175": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-17",
 "lists": [
 {
 "cols": {
@@ -85215,7 +85215,7 @@
 ]
 },
 "2015122300021209": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-17",
 "lists": [
 {
 "cols": {
@@ -85388,6 +85388,137 @@
 }
 ]
 },
+"2015122300021216": {
+"fetched": "2026-12-17",
+"lists": [
+{
+"cols": {
+"CNP_NM": "지자체명",
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SX_PP_DS_NM": "전용여부"
+},
+"rows": [
+{
+"CNP_NM": "경상남도",
+"DNG_HS_ADR": "경남 창원시(상우더헤라우스)",
+"LTR_SPL_RMNO": "6",
+"QUP_CNT": "18",
+"SX_PP_DS_NM": "해당없음"
+}
+]
+}
+]
+},
+"2015122300021217": {
+"fetched": "2026-12-17",
+"lists": [
+{
+"cols": {
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SGG_NM": "지자체명"
+},
+"rows": [
+{
+"DNG_HS_ADR": "경남 창원시(마산합포구)",
+"LTR_SPL_RMNO": "1",
+"QUP_CNT": "5",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 창원시(마산회원구)",
+"LTR_SPL_RMNO": "1",
+"QUP_CNT": "5",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 창원시(성산구)",
+"LTR_SPL_RMNO": "3",
+"QUP_CNT": "15",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 창원시(의창구)",
+"LTR_SPL_RMNO": "4",
+"QUP_CNT": "20",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 창원시(진해구)",
+"LTR_SPL_RMNO": "16",
+"QUP_CNT": "48",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 진주시",
+"LTR_SPL_RMNO": "2",
+"QUP_CNT": "12",
+"SGG_NM": "경상남도 진주시"
+},
+{
+"DNG_HS_ADR": "경남 사천시",
+"LTR_SPL_RMNO": "5",
+"QUP_CNT": "20",
+"SGG_NM": "경상남도 사천시"
+},
+{
+"DNG_HS_ADR": "경남 김해시",
+"LTR_SPL_RMNO": "50",
+"QUP_CNT": "150",
+"SGG_NM": "경상남도 김해시"
+},
+{
+"DNG_HS_ADR": "경남 양산시",
+"LTR_SPL_RMNO": "5",
+"QUP_CNT": "20",
+"SGG_NM": "경상남도 양산시"
+}
+]
+}
+]
+},
+"2015122300021218": {
+"fetched": "2026-12-17",
+"lists": [
+{
+"cols": {
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SGG_NM": "지자체명"
+},
+"rows": [
+{
+"DNG_HS_ADR": "경남 창원시(마산)",
+"LTR_SPL_RMNO": "1",
+"QUP_CNT": "5",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 창원시(창원)",
+"LTR_SPL_RMNO": "1",
+"QUP_CNT": "5",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 김해시",
+"LTR_SPL_RMNO": "4",
+"QUP_CNT": "20",
+"SGG_NM": "경상남도 김해시"
+},
+{
+"DNG_HS_ADR": "경남 양산시",
+"LTR_SPL_RMNO": "4",
+"QUP_CNT": "20",
+"SGG_NM": "경상남도 양산시"
+}
+]
+}
+]
+},
 "2015122300021219": {
 "fetched": "2026-12-16",
 "lists": [
@@ -85511,6 +85642,64 @@
 "RFE": "공고문 참조",
 "SBD_LGO_NM": "양산사송 A-2블록(신혼희망타운,행복주택)",
 "SPL_AR": "77.6063"
+}
+]
+}
+]
+},
+"2015122300021221": {
+"fetched": "2026-12-17",
+"lists": [
+{
+"cols": {
+"CNP_NM": "지자체명",
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SX_PP_DS_NM": "전용여부"
+},
+"rows": [
+{
+"CNP_NM": "경상남도",
+"DNG_HS_ADR": "경남 창원시(공동거주형)",
+"LTR_SPL_RMNO": "2",
+"QUP_CNT": "10",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "경상남도",
+"DNG_HS_ADR": "경남 창원시(마산)",
+"LTR_SPL_RMNO": "2",
+"QUP_CNT": "10",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "경상남도",
+"DNG_HS_ADR": "경남 창원시(창원)",
+"LTR_SPL_RMNO": "6",
+"QUP_CNT": "18",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "경상남도",
+"DNG_HS_ADR": "경남 창원시(진해)",
+"LTR_SPL_RMNO": "7",
+"QUP_CNT": "21",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "경상남도",
+"DNG_HS_ADR": "경남 진주시",
+"LTR_SPL_RMNO": "15",
+"QUP_CNT": "60",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "경상남도",
+"DNG_HS_ADR": "경남 김해시",
+"LTR_SPL_RMNO": "12",
+"QUP_CNT": "48",
+"SX_PP_DS_NM": "해당없음"
 }
 ]
 }
