@@ -86004,5 +86004,123 @@
 ]
 }
 ]
+},
+"2015122300021231": {
+"fetched": "2026-12-21",
+"lists": [
+{
+"cols": {
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SGG_NM": "지자체명"
+},
+"rows": [
+{
+"DNG_HS_ADR": "경남 창원시(마산합포구)",
+"LTR_SPL_RMNO": "1",
+"QUP_CNT": "5",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 창원시(마산회원구)",
+"LTR_SPL_RMNO": "1",
+"QUP_CNT": "5",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 창원시(성산구)",
+"LTR_SPL_RMNO": "3",
+"QUP_CNT": "15",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 창원시(의창구)",
+"LTR_SPL_RMNO": "4",
+"QUP_CNT": "20",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 창원시(진해구)",
+"LTR_SPL_RMNO": "16",
+"QUP_CNT": "48",
+"SGG_NM": "경상남도 창원시"
+},
+{
+"DNG_HS_ADR": "경남 진주시",
+"LTR_SPL_RMNO": "2",
+"QUP_CNT": "12",
+"SGG_NM": "경상남도 진주시"
+},
+{
+"DNG_HS_ADR": "경남 사천시",
+"LTR_SPL_RMNO": "5",
+"QUP_CNT": "20",
+"SGG_NM": "경상남도 사천시"
+},
+{
+"DNG_HS_ADR": "경남 김해시",
+"LTR_SPL_RMNO": "50",
+"QUP_CNT": "150",
+"SGG_NM": "경상남도 김해시"
+},
+{
+"DNG_HS_ADR": "경남 양산시",
+"LTR_SPL_RMNO": "5",
+"QUP_CNT": "20",
+"SGG_NM": "경상남도 양산시"
+}
+]
+}
+]
+},
+"2015122300021233": {
+"fetched": "2026-12-21",
+"lists": [
+{
+"cols": {
+"DDO_AR": "전용면적(㎡)",
+"HSH_CNT": "세대수",
+"HTY_NNA": "주택형",
+"LS_GMY": "임대보증금(원)",
+"NOW_HSH_CNT": "금회공급 세대수",
+"RFE": "월임대료(원)",
+"SBD_LGO_NM": "단지명",
+"SPL_AR": "공급면적"
+},
+"rows": [
+{
+"DDO_AR": "26.01",
+"HSH_CNT": "55",
+"HTY_NNA": "26,27㎡형",
+"LS_GMY": "공고문 참조",
+"NOW_HSH_CNT": "17",
+"RFE": "공고문 참조",
+"SBD_LGO_NM": "충주호암부강",
+"SPL_AR": "35.417"
+},
+{
+"DDO_AR": "28.56",
+"HSH_CNT": "104",
+"HTY_NNA": "28",
+"LS_GMY": "공고문 참조",
+"NOW_HSH_CNT": "46",
+"RFE": "공고문 참조",
+"SBD_LGO_NM": "더푸른리버뷰(구.충주쉼터리버타운)",
+"SPL_AR": "42.7969"
+},
+{
+"DDO_AR": "38.65",
+"HSH_CNT": "35",
+"HTY_NNA": "38",
+"LS_GMY": "공고문 참조",
+"NOW_HSH_CNT": "17",
+"RFE": "공고문 참조",
+"SBD_LGO_NM": "더푸른리버뷰(구.충주쉼터리버타운)",
+"SPL_AR": "57.9166"
+}
+]
+}
+]
 }
 }
