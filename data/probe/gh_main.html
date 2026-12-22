@@ -27,7 +27,7 @@
 	<meta http-equiv="Pragma" content="no-cache">
 	<meta http-equiv="Cache-Control" content="no-cache">
 	<link rel="icon" type="image/ico" href="https://apply-cdn.gh.or.kr/images/favicon.ico?v=20261110">
-	<link rel="stylesheet" type="text/css" href="https://apply-cdn.gh.or.kr/css/all.css?v=20261208">
+	<link rel="stylesheet" type="text/css" href="https://apply-cdn.gh.or.kr/css/all.css?v=20261218">
 	<link rel="stylesheet" type="text/css" href="https://apply-cdn.gh.or.kr/css/add.css?v=20261110">
 	<!-- any-id미사용시 아래 include 주석 -->
 	
@@ -2898,6 +2898,21 @@ document.querySelectorAll('a').forEach(function(link) {
 		var endPoint = pendingEndPoint || sessionStorage.getItem(STORAGE_KEY);
 
 		closeLoginConfirm();
+
+		//예비자대상자 클릭 일 경우  당첨자목록 조회로 변경
+		if ( endPoint == "/sb/sr/sr7360/selectReserveList.do" ) {
+
+			endPoint = "/sb/sr/sr7351/selectPblancWinnerList.do";
+		}
+		else if ( endPoint == "/sb/sr/sr7350/selectWinnerList.do" ) {
+
+			endPoint = "/sb/sr/sr7351/selectPblancWinnerList.do";
+		}
+		//서류제출대상자 클릭 일 경우 서류제출자당첨자 목록 조회로 변경
+		else if ( endPoint == "/sb/sr/sr7310/selectPaprSbmsnTrprList.do") {
+
+			endPoint = "/sb/sr/sr7310/selectPbancList.do";
+		}
 
 		//1.정상적인 경우
 		location.href = "/oidc/auth" + "?endPoint=" + encodeURIComponent(endPoint);
