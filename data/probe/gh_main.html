@@ -380,13 +380,15 @@
 
 	<script>
 		
+
+		
 		/* 팝업 닫으면 다신보지않기 */
-		function closeStopInfo6() {
+/* 		function closeStopInfo6() {
 			if ($("#stop_info6 #today_show6").is(":checked")) {
 				localStorage.setItem("anyidNoticeHidden", "Y");
 			}
 			$("#stop_info6").hide(); //popclose 오류로인한 코드 변경
-		}
+		} */
 		
 		var strReqUri = "/WEB-INF/jsp/ghhmw/index.jsp";
 		strReqUri = strReqUri.toUpperCase();
@@ -449,43 +451,11 @@
 
 </head>
 <body>
+
+
 <!--  SR-10090 : 팝업 미게시처리 -->
 <!-- 이미지 팝업 index 이미지 팝업과 함께 작업 popOpen($('button[data-modal="stop_info6"]')); -->
-
-<button style="display: none;" type="hidden" class="btn_normal blue_btn" data-modal="stop_info6" onclick="javascript:popOpen($(this));"></button>
-<div class="pop_wrapper" id="stop_info6" tabindex="0">
-	<div class="pop_wrap" style="max-width:930px !important;">
-		<div class="pop_cell">
-			<div class="pop_box" style="max-width:70% !important;">
-				<div class="pop_tit_box">
-					<div class="pop_tit">
-						<h4>GH주택청약센터 정부통합인증 Any-ID 로그인 안내</h4>
-						<a href="javascript:void(0);" class="close_pop" onclick="closeStopInfo6(); return false;" title="닫기"><i class="xi-close"></i></a>
-					</div>
-				</div>
-				<div class="pop_content sub_textbox txt_c" style="overflow:overlay !important;">
-					<img style="max-width: " src="https://apply-cdn.gh.or.kr/images/anyid_notice.png?v=20261110"
-						alt="안녕하십니까? 경기주택도시공사입니다.
-						GH주택청약센터 로그인 수단 추가 안내드립니다.
-						GH주택청약센터에 기존 로그인 방식(금융 인증서, 공동 인증서 및 네이버 인증서) 외 정부통합인증 Any-ID 로그인이 추가 되었습니다.
-						정부 통합인증 Any-ID는 대한민국 행정안전부가 운영하는 서비스로,
-						연계된 전자정보 누리집 이용 시 한번의 인증으로 반복 로그인 절차 없이 대한민국 전자정부 누리집을 편리하게 이용할 수 있도록 지원하는 서비스 입니다.
-						(상세정보는 https://www.anyid.go.kr 참조)
-						최초 1회에 한해 Any-ID 사용자 등록 절차가 필요하며, 이후에는 등록된 인증수단을 통해 서비스를 이용하실 수 있습니다.
-						Any-ID 사용자 등록을 희망하지 않으실 경우, 기존과 동일한 방법(GH주택청약센터 로그인)을 사용하여 GH주택청약센터 로그인이 가능합니다.">
-				</div>
-				<div class="apply_wrap today_show">
-					<div class="checkbox_st square">
-
-						<input type="checkbox" id="today_show6" name="today_show6" >
-						<label for="today_show6"><span>다시 보지 않기</span></label>
-					</div>
-					<button type="button" class="btn-close" id="btnNormalClose">닫기</button>
-				</div>
-			</div>
-		</div>
-	</div>
-</div>
+<!-- [SR-12695] Any-ID 설명 팝업 제거  -->
 
 <!-- 웹접근성 네비게이션///// -->
 <div class="navi_tab">
@@ -2327,7 +2297,8 @@ $(function() {
 
 	/*이미지 팝업 CommonIncludeHeader popupYN 이미지 팝업과 함께 작업*/
 
-	if ($("#stop_info6").length > 0) {
+	/* [SR-12695] Any-ID 설명 팝업 제거 */
+/* 	if ($("#stop_info6").length > 0) {
 		if (localStorage.getItem("anyidNoticeHidden") === "Y") {
 			$("#stop_info6").hide();
 		} else {
@@ -2339,6 +2310,10 @@ $(function() {
 	$('#btnNormalClose').on('click', function() {
 		closeStopInfo6();
 	});
+ */
+
+
+
 
 
 /*
@@ -2915,14 +2890,16 @@ document.querySelectorAll('a').forEach(function(link) {
 		}
 
 		//1.정상적인 경우
-		location.href = "/oidc/auth" + "?endPoint=" + encodeURIComponent(endPoint);
+		//location.href = "/oidc/auth" + "?endPoint=" + encodeURIComponent(endPoint);
 
-		//2.정부통합로인은 제외시키며 netfunnel 사용
-		  //anyLoginForm.jsp 의 anyidC.LOAD_MODULE수정
-		  //.$net.href('/loginWait'); 로 변경
+		//2.netfunnel 사용
+		$net.href('/loginWait');
 
-		//3.GH주택청약센터 로그인만 사용
-		//$net.href('/login/newlogin.do');
+		//3.정부통합로인은 제외시키며 netfunnel 사용
+		//anyLoginForm.jsp 의 anyidC.LOAD_MODULE수정
+
+		//4.GH주택청약센터 로그인만 사용
+		//$net.href('/login/login.do');
 	}
 
 	function cleanLoginConfirmQuery() {

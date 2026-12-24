@@ -5640,7 +5640,7 @@
 "lists": []
 },
 "0000061235": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-24",
 "lists": [
 {
 "cols": {
@@ -84167,7 +84167,7 @@
 ]
 },
 "2015122300021170": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-24",
 "lists": [
 {
 "cols": {
@@ -85166,6 +85166,78 @@
 }
 ]
 },
+"2015122300021203": {
+"fetched": "2026-12-24",
+"lists": [
+{
+"cols": {
+"CNP_NM": "지자체명",
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SX_PP_DS_NM": "전용여부"
+},
+"rows": [
+{
+"CNP_NM": "전남광주통합특별시",
+"DNG_HS_ADR": "광주 동구",
+"LTR_SPL_RMNO": "10",
+"QUP_CNT": "30",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "전남광주통합특별시",
+"DNG_HS_ADR": "광주 서구",
+"LTR_SPL_RMNO": "24",
+"QUP_CNT": "72",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "전남광주통합특별시",
+"DNG_HS_ADR": "광주 남구",
+"LTR_SPL_RMNO": "8",
+"QUP_CNT": "24",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "전남광주통합특별시",
+"DNG_HS_ADR": "광주 북구",
+"LTR_SPL_RMNO": "14",
+"QUP_CNT": "42",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "전남광주통합특별시",
+"DNG_HS_ADR": "광주 광산구",
+"LTR_SPL_RMNO": "6",
+"QUP_CNT": "18",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "전남광주통합특별시",
+"DNG_HS_ADR": "전남 목포시",
+"LTR_SPL_RMNO": "3",
+"QUP_CNT": "9",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "전남광주통합특별시",
+"DNG_HS_ADR": "전남 순천시",
+"LTR_SPL_RMNO": "4",
+"QUP_CNT": "12",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "전남광주통합특별시",
+"DNG_HS_ADR": "전남 나주시",
+"LTR_SPL_RMNO": "22",
+"QUP_CNT": "66",
+"SX_PP_DS_NM": "해당없음"
+}
+]
+}
+]
+},
 "2015122300021204": {
 "fetched": "2026-12-22",
 "lists": [
@@ -85337,6 +85409,108 @@
 "RFE": "공고문 참조",
 "SBD_LGO_NM": "경북의성 행복주택",
 "SPL_AR": "67.0294"
+}
+]
+}
+]
+},
+"2015122300021206": {
+"fetched": "2026-12-24",
+"lists": [
+{
+"cols": {
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SGG_NM": "지자체명"
+},
+"rows": [
+{
+"DNG_HS_ADR": "광주 서구",
+"LTR_SPL_RMNO": "5",
+"QUP_CNT": "15",
+"SGG_NM": "전남광주통합특별시 서구"
+},
+{
+"DNG_HS_ADR": "광주 남구",
+"LTR_SPL_RMNO": "16",
+"QUP_CNT": "48",
+"SGG_NM": "전남광주통합특별시 남구"
+},
+{
+"DNG_HS_ADR": "광주 북구",
+"LTR_SPL_RMNO": "7",
+"QUP_CNT": "21",
+"SGG_NM": "전남광주통합특별시 북구"
+},
+{
+"DNG_HS_ADR": "광주 광산구",
+"LTR_SPL_RMNO": "10",
+"QUP_CNT": "30",
+"SGG_NM": "전남광주통합특별시 광산구"
+},
+{
+"DNG_HS_ADR": "전남 목포시",
+"LTR_SPL_RMNO": "4",
+"QUP_CNT": "12",
+"SGG_NM": "전남광주통합특별시 목포시"
+},
+{
+"DNG_HS_ADR": "전남 여수시",
+"LTR_SPL_RMNO": "27",
+"QUP_CNT": "81",
+"SGG_NM": "전남광주통합특별시 여수시"
+},
+{
+"DNG_HS_ADR": "전남 순천시",
+"LTR_SPL_RMNO": "18",
+"QUP_CNT": "54",
+"SGG_NM": "전남광주통합특별시 순천시"
+}
+]
+}
+]
+},
+"2015122300021207": {
+"fetched": "2026-12-24",
+"lists": [
+{
+"cols": {
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SGG_NM": "지자체명"
+},
+"rows": [
+{
+"DNG_HS_ADR": "광주 동구",
+"LTR_SPL_RMNO": "2",
+"QUP_CNT": "6",
+"SGG_NM": "전남광주통합특별시 동구"
+},
+{
+"DNG_HS_ADR": "광주 서구",
+"LTR_SPL_RMNO": "5",
+"QUP_CNT": "15",
+"SGG_NM": "전남광주통합특별시 서구"
+},
+{
+"DNG_HS_ADR": "광주 남구",
+"LTR_SPL_RMNO": "6",
+"QUP_CNT": "18",
+"SGG_NM": "전남광주통합특별시 남구"
+},
+{
+"DNG_HS_ADR": "광주 북구",
+"LTR_SPL_RMNO": "6",
+"QUP_CNT": "18",
+"SGG_NM": "전남광주통합특별시 북구"
+},
+{
+"DNG_HS_ADR": "광주 광산구",
+"LTR_SPL_RMNO": "5",
+"QUP_CNT": "15",
+"SGG_NM": "전남광주통합특별시 광산구"
 }
 ]
 }
@@ -86042,7 +86216,7 @@
 ]
 },
 "2015122300021228": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-24",
 "lists": [
 {
 "cols": {
@@ -86131,7 +86305,7 @@
 ]
 },
 "2015122300021229": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-24",
 "lists": [
 {
 "cols": {
@@ -86209,7 +86383,7 @@
 ]
 },
 "2015122300021231": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-24",
 "lists": [
 {
 "cols": {
@@ -86278,7 +86452,7 @@
 ]
 },
 "2015122300021233": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-24",
 "lists": [
 {
 "cols": {
