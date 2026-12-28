@@ -1,20 +1,4 @@
 {
-"http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237729": {
-"date": "2026-12-22 16:46",
-"desc": "홍 장관은 \"8·13 공급 대책에 이어 신축매입약정 가속화, 건설임대 세제 완화, PF 지원 강화 등 공급 확대를 위한 조치를 보강하겠다\"고 말했습니다. 이어 \"전월세 정책대출은 대출한도를 유지하되 청년의 지원 연령을...",
-"q": "매입임대",
-"src": "mbn.mk.co.kr",
-"title": "국토장관 \"공적주택 119만호 공급 속도…전월세 부담 완화\"",
-"url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237729"
-},
-"http://www.4th.kr/news/articleView.html?idxno=2124692": {
-"date": "2026-12-22 14:40",
-"desc": "우선 단기간에 전월세 공급 물량을 늘리기 위해 한국토지주택공사(LH)가 보유한 임대주택 가운데 3개월... 신청자가 공급 물량을 초과할 경우 적용할 입주자 선정 기준은 추후 모집 공고를 통해 공개한다. 내년...",
-"q": "LH 임대 공고",
-"src": "4th.kr",
-"title": "공공임대 빈집 5.7만가구 푼다..소득·자산 요건 한시 폐지",
-"url": "http://www.4th.kr/news/articleView.html?idxno=2124692"
-},
 "http://www.beyondpost.co.kr/view.php?ud=20261223101019364646a9e4dd7f_30": {
 "date": "2026-12-23 10:12",
 "desc": "자립한 지 3년 이내인 전국 자립준비청년 54명에게 약 5000만원 상당의 가구를 지원했으며, 개인 주거 공간에서 자립생활시설로 지원 범위도 확대했다. 제주 지역 자립생활시설인 ‘제주시온빌자립생활관’에는 약...",
@@ -223,6 +207,14 @@
 "title": "서희건설, 남양주 왕숙 A-12BL 공공주택 14공구 수주",
 "url": "http://www.koreastocknews.com/news/articleView.html?idxno=123059"
 },
+"http://www.newsprime.co.kr/news/article.html?no=760830": {
+"date": "2026-12-28 08:56",
+"desc": "시는 지역 실정에 부합하는 매입임대주택을 꾸준히 늘리고, 낡은 단지 내 시설을 고치는 지원사업을 과감히 확대해 정주 만족도를 끌어올렸다. 또한 전담 조직인 주거대책 TF를 꾸려 시시각각 변하는 지역 내 주거 이슈를...",
+"q": "매입임대",
+"src": "newsprime.co.kr",
+"title": "문경시, 경북도 주택행정평가 최우수상 영예···살기 좋은 주거도시 ...",
+"url": "http://www.newsprime.co.kr/news/article.html?no=760830"
+},
 "http://www.newsroad.co.kr/news/articleView.html?idxno=70238": {
 "date": "2026-12-24 15:20",
 "desc": "시세의 60~70% 수준으로 임대료를 책정하고, 자녀가 있는 가구에는 최장 14년의 거주 기간을 보장한다. SH는... 입주자는 10년 거주 이후 장기전세주택Ⅱ로 우선 이주를 신청할 기회를 얻는다. 당첨자는 서류 심사 등을...",
@@ -230,6 +222,22 @@
 "src": "newsroad.co.kr",
 "title": "SH, 신혼부부용 '미리내집' 86세대 공급…최장 14년 거주",
 "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70238"
+},
+"http://www.newstown.co.kr/news/articleView.html?idxno=726871": {
+"date": "2026-12-27 22:53",
+"desc": "황희민 돌봄복지국장은 지난 24일 시청 중회의실에서 개최한 지엠(GM) 정책브리핑에서 주거복지센터 운영 현황과 주거취약계층 발굴, 공공임대주택 연계, 이주 및 정착 지원, 사후관리로 이어지는 5단계 주거복지...",
+"q": "공공임대주택",
+"src": "newstown.co.kr",
+"title": "광명시, 주거취약계층 5단계 안전망 구축…2027년 매입임대주택 공급",
+"url": "http://www.newstown.co.kr/news/articleView.html?idxno=726871"
+},
+"http://www.newstown.co.kr/news/articleView.html?idxno=726872": {
+"date": "2026-12-27 22:40",
+"desc": "시가 직접 운영하는 센터는 주거 상담과 사례관리, 주거취약지역 실태조사, 공공임대주택 입주 연계 등을 담당한다. 비닐하우스와 고시원, 지하층 등 주거환경이 열악한 곳을 조사하고 지원이 필요한 가구를 발굴한다....",
+"q": "공공임대주택",
+"src": "newstown.co.kr",
+"title": "[김병철 칼럼] 집을 넘어 삶을 돌보는 광명시 주거복지",
+"url": "http://www.newstown.co.kr/news/articleView.html?idxno=726872"
 },
 "http://www.opinionnews.co.kr/news/articleView.html?idxno=148865": {
 "date": "2026-12-25 09:00",
@@ -399,14 +407,6 @@
 "title": "연말 '밀어내기 분양' 공치나 … 대형사 브랜드 단지도 줄줄이 미달",
 "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350157.html"
 },
-"https://biz.sbs.co.kr/article_hub/20000354370?division=NAVER": {
-"date": "2026-12-22 13:30",
-"desc": "지난 9월 기준 수도권 LH 임대주택 공실은 2만1천381호입니다. 정부는 엄격한 입주자격 등을 공실 원인으로... 국토교통부는 소득이 낮은 순으로 배정하는 방식 등을 예로 들며 입주자 모집공고를 통해 밝히겠다고...",
-"q": "LH 임대 공고",
-"src": "sbs.co.kr",
-"title": "석 달 빈 LH 임대, 소득·자산 안 본다…보편형 임대 내년 3만호",
-"url": "https://biz.sbs.co.kr/article_hub/20000354370?division=NAVER"
-},
 "https://biz.sbs.co.kr/article_hub/20000354718?division=NAVER": {
 "date": "2026-12-23 18:24",
 "desc": "서울주택도시개발공사, SH가 대학생과 청년, 신혼부부, 고령자 등을 대상으로 행복주택 486가구의 입주자를 모집합니다. SH는 원에디션강남을 포함한 행복주택 486가구의 입주자와 예비 입주자를 모집한다고 오늘...",
@@ -479,13 +479,29 @@
 "title": "LH, AI 활용해 임대주택 유지보수 신청 간소화",
 "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126917"
 },
-"https://news.bizwatch.co.kr/article/real_estate/2026/12/22/0003": {
-"date": "2026-12-22 13:54",
-"desc": "매입물량은 공적임대 주택으로 활용한다. HUG는 든든전세주택의 매입과 임차인 모집공고 기간을 단축해... 또한 LH 임대주택도 지원한다. 임대소득 관련 세제지원(세액 50% 감면), 보증보험 가입 면제, 공실 발생 시...",
-"q": "LH 임대 공고",
-"src": "bizwatch.co.kr",
-"title": "월소득 1000만원 맞벌이 신혼에도 공공임대 문 연다",
-"url": "https://news.bizwatch.co.kr/article/real_estate/2026/12/22/0003"
+"https://news.einfomax.co.kr/news/articleView.html?idxno=4451437": {
+"date": "2026-12-28 10:08",
+"desc": "'인허가 체감 부족' 지적에 착공으로 기준 전환 매입임대 등도 공급 물량에 포함…실수요자 체감 간극 지적도 제5차 주택공급 정례 브리핑[출처: 연합뉴스 자료 사진] (서울=연합인포맥스) 정필중 기자 = 정부가 주택 공급...",
+"q": "매입임대",
+"src": "einfomax.co.kr",
+"title": "[주택공급 점검] 착공으로 바꾼 셈법…정례브리핑 효과는",
+"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451437"
+},
+"https://news.einfomax.co.kr/news/articleView.html?idxno=4451438": {
+"date": "2026-12-28 10:08",
+"desc": "8곳 중 5곳은 인허가 및 신탁 관련 문제를 겪었고, 이외 3곳은 캠코펀드 투자, 한국토지주택공사(LH) 매입임대 심사 통과, 주택도시보증공사(HUG) 보증이 추진됐다. 인허가 등 행정 절차 해소와 공공기관 자금·보증 지원...",
+"q": "매입임대",
+"src": "einfomax.co.kr",
+"title": "[주택공급 점검] PF 애로 해소하지만…공사비·규제 부담 '여전'",
+"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451438"
+},
+"https://news.einfomax.co.kr/news/articleView.html?idxno=4451440": {
+"date": "2026-12-28 10:08",
+"desc": "정부는 수도권·서울 착공 목표치와 함께 2030년까지 한국토지주택공사(LH)가 전세임대 19만1천가구를 공급하겠다는 등 굵직한 숫자를 제시해 왔다. 보증금 반환 불안을 줄이기 위한 '전월세 안심신탁' 등 임대차 안전장치...",
+"q": "전세임대",
+"src": "einfomax.co.kr",
+"title": "[주택공급 점검] 전월세 공급, '숫자'와 '체감' 사이",
+"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451440"
 },
 "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746305&ref=A": {
 "date": "2026-12-23 11:00",
@@ -534,14 +550,6 @@
 "src": "tf.co.kr",
 "title": "LH 임대주택 수리 신청에 AI 도입…365일 접수 가능",
 "url": "https://news.tf.co.kr/read/economy/2405162.htm"
-},
-"https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290234.html": {
-"date": "2026-12-22 16:46",
-"desc": "소득 기준을 기준 중위소득 200% 이하로 넓힌 보편형 임대주택도 확대해 4인 가구 기준 월 소득 1,299만... 전월세 부담 완화를 위해 버팀목 전세대출 보증금 상한도 수도권 기준 3억 원에서 4억 원으로 올린다....",
-"q": "전세임대",
-"src": "tvchosun.com",
-"title": "정부, 내년 민생에 50조원 푼다…일자리·주거·지역경제 '3대 프로젝트...",
-"url": "https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290234.html"
 },
 "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390221.html": {
 "date": "2026-12-23 17:32",
@@ -663,13 +671,13 @@
 "title": "SH, 행복주택 486가구 입주자 모집",
 "url": "https://www.asiatime.co.kr/article/20261223500466"
 },
-"https://www.asiatoday.co.kr/kn/view.php?key=20261222010009118": {
-"date": "2026-12-22 14:48",
-"desc": "국토교통부에 따르면 올해 9월 기준 수도권 한국토지주택공사(LH) 임대주택 공실은 2만1381가구에 달한다.... 주택도시보증공사(HUG)가 공급하는 든든전세주택도 매입부터 임차인 모집공고까지 걸리는 기간을 단축한다....",
-"q": "LH 임대 공고",
-"src": "asiatoday.co.kr",
-"title": "[2027 경제방향] 빈 공공임대 2만가구…정부, 입주 문턱 낮춘다",
-"url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009118"
+"https://www.asiatime.co.kr/article/20261228500046": {
+"date": "2026-12-28 09:52",
+"desc": "수도권과 규제지역 내 아파트를 임대한 1주택자가 부부 모두 실거주 이력이 없는 경우 등 일정 요건에 해당하면 전세대출 신규 취급과 만기 연장도 제한된다. 주택 보유자의 실거주 여부에 따라 금융 접근성이...",
+"q": "전세임대",
+"src": "asiatime.co.kr",
+"title": "내년 부동산 제도 대폭 손질…세금·대출·청약 달라진다",
+"url": "https://www.asiatime.co.kr/article/20261228500046"
 },
 "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009669": {
 "date": "2026-12-23 17:58",
@@ -686,6 +694,14 @@
 "src": "asiatoday.co.kr",
 "title": "민간 미분양에 중산층 임대까지…LH에 쏠린 공급 청구서",
 "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261224010009884"
+},
+"https://www.asiatoday.co.kr/kn/view.php?key=20261228010010727": {
+"date": "2026-12-28 08:30",
+"desc": "LH가 사들인 집은 공적임대주택으로 쓰입니다.매입가격은 감정가와 분양가 중 낮은 금액이 기준입니다. 여기에 미분양률에 따라 85~89%의 비율을 적용하고, 조기 착공 등 조건을 채우면 최대 100%까지 올려줍니다. 확약...",
+"q": "매입임대",
+"src": "asiatoday.co.kr",
+"title": "[시사용어] 미분양 매입확약·신축매입약정",
+"url": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010727"
 },
 "https://www.autodaily.co.kr/news/articleView.html?idxno=603192": {
 "date": "2026-12-22 17:06",
@@ -863,22 +879,6 @@
 "title": "[2026 대한경제 건설대상] 올해의 공기업대상 - 주택도시보증공사(HUG)",
 "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171733429720878"
 },
-"https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221404222230420": {
-"date": "2026-12-22 15:40",
-"desc": "지방에 한정했던 한국토지주택공사(LH)의 준공 후 미분양 매입임대는 수도권 비규제지역까지, 수도권 LH... 1%에 머물렀고, 올해 4월 공고에서도 신청한 6953가구 중 950가구만 심의를 통과했다. 고준석 연세대 상남경영원...",
-"q": "LH 임대 공고",
-"src": "dnews.co.kr",
-"title": "[2027 경제정책방향] ⑤ “지방 미분양이 문제”라더니…미분양 매입은...",
-"url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221404222230420"
-},
-"https://www.donga.com/news/Economy/article/all/20261222/135246052/1": {
-"date": "2026-12-22 14:16",
-"desc": "또 전월세 문제 해소를 위해 3개월 이상 비어 있는 한국토지주택공사(LH) 공공 임대는 소득·자산과... 공적임대 10만8000채, 공공분양 3만6000채, 보편형 공고임대 3만 채 등이 포함된다. 주거 안심 분야에서는 보편형...",
-"q": "LH 임대 공고",
-"src": "donga.com",
-"title": "월소득 1000만원 맞벌이 부부도 공공임대 입주할수 있다",
-"url": "https://www.donga.com/news/Economy/article/all/20261222/135246052/1"
-},
 "https://www.donga.com/news/Economy/article/all/20261223/135251222/2": {
 "date": "2026-12-23 04:36",
 "desc": "공공임대를 한시적으로 소득과 자산 기준을 적용하지 않고 무주택자에게 공급한다. 올해 9월 기준 수도권의 3개월 이상 공실은 2만1381채다. 버팀목 전세대출의 경우 대상 주택의 보증금 기준을 수도권은 3억...",
@@ -919,14 +919,6 @@
 "title": "3개월 빈 임대주택, 소득·자산 안 따진다…무주택자 누구나 신청",
 "url": "https://www.edaily.co.kr/News/Read?newsId=03496486645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
 },
-"https://www.ekn.kr/web/view.php?key=20261222026356175": {
-"date": "2026-12-22 13:52",
-"desc": "국토교통부가 파악한 LH 공적임대주택 가운데 3개월 이상 공실인 주택은 전국 약 5만7000호다. 수도권에는... 모집 공고를 통해 공개할 예정이라고 밝혔다. 국토부 주택토지실장은 21일 정부세종청사에서 열린...",
-"q": "LH 임대 공고",
-"src": "ekn.kr",
-"title": "소득·자산 안 따지고 LH 공실 임대주택 개방…내년 1월 중순부터 모집",
-"url": "https://www.ekn.kr/web/view.php?key=20261222026356175"
-},
 "https://www.ekn.kr/web/view.php?key=20261222028566957": {
 "date": "2026-12-22 17:56",
 "desc": "매입임대와 전세임대 지원단가도 유형별로 1000만~2000만원씩 인상한다. 국토부는 지난 21일 정부세종청사에서 열린 주거분야 백브리핑에서 당초 정부안에 반영된 건설임대 지원단가 인상률을 10%에서 20%로 확대하고...",
@@ -935,13 +927,13 @@
 "title": "정부, 건설임대 지원단가 20% 인상…공적주택 119만호 공급에 LH 부담 던...",
 "url": "https://www.ekn.kr/web/view.php?key=20261222028566957"
 },
-"https://www.etnews.com/20261222000409": {
-"date": "2026-12-22 16:39",
-"desc": "총 498세대 규모로 조성되며, 전 세대 전용면적 59㎡로 구성된다. 가장 큰 특징은 8년간 안정적으로 거주할 수 있다는 점이다. 임대차 계약 만료에 맞춰 새로운 집을 알아봐야 하는 부담을 줄이고, 장기적인 생활 계획을 세울...",
-"q": "전세임대",
-"src": "etnews.com",
-"title": "8년 거주 가능한 공공지원 민간임대…'부경경마공원역 디에트르 더 리버...",
-"url": "https://www.etnews.com/20261222000409"
+"https://www.eroun.net/news/articleView.html?idxno=100619": {
+"date": "2026-12-28 09:38",
+"desc": "영구임대주택 예비입주가구 모집에 나선다. 군포시는 2027년 1월 25일부터 29일까지 5일간 관내 2개 단지에서... 28일 공고 기준 군포시 거주 무주택자 대상 신청 대상은 입주자 모집공고일인 2026년 12월 28일 현재...",
+"q": "LH 임대 공고",
+"src": "eroun.net",
+"title": "군포시, 내년 1월 LH 영구임대 예비입주자 170세대 접수…산본 2개 단지...",
+"url": "https://www.eroun.net/news/articleView.html?idxno=100619"
 },
 "https://www.etnews.com/20261224000040": {
 "date": "2026-12-24 10:14",
@@ -990,6 +982,22 @@
 "src": "etoday.co.kr",
 "title": "[분양캘린더] 12월 다섯째 주 '괴정역 푸르지오 더 센트럴' 등 3432가구 ...",
 "url": "https://www.etoday.co.kr/news/view/2665255"
+},
+"https://www.etoday.co.kr/news/view/2665743": {
+"date": "2026-12-28 10:34",
+"desc": "든든전세주택은 HUG가 전세보증금을 대신 갚아준 주택을 직접 매입해 무주택 가구에 공공임대주택으로 공급하는 사업이다. HUG가 임대인이어서 전세보증금 미반환 우려를 덜 수 있고 주변 시세의 90% 이하 수준인...",
+"q": "매입임대",
+"src": "etoday.co.kr",
+"title": "HUG, 든든전세주택 900가구 입주자 모집…올해 공급 규모 2배 확대",
+"url": "https://www.etoday.co.kr/news/view/2665743"
+},
+"https://www.financialpost.co.kr/news/articleView.html?idxno=309007": {
+"date": "2026-12-28 10:00",
+"desc": "충북 제천서부 통합공공임대주택 42가구는 28~31일 입주 신청을 받는다. 여러 단지에 청약하려면 당첨자 발표일도 확인해야 한다. 양주·대전·진주 단지는 내년 1월 6일, 인천 2개 단지와 부산 단지는 7일로 발표일이...",
+"q": "공공임대주택",
+"src": "financialpost.co.kr",
+"title": "올해 마지막 주 전국 10곳서 청약…3400여 가구 공급",
+"url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309007"
 },
 "https://www.fnnews.com/news/202612211631015764": {
 "date": "2026-12-25 07:01",
@@ -1078,6 +1086,14 @@
 "src": "g-enews.com",
 "title": "[분양 한눈에] 올해 마지막 주 전국 3432가구 청약…인천·청주·진주 ‘...",
 "url": "https://www.g-enews.com/view.php?ud=2026122609390390672aa6f4cdad_1"
+},
+"https://www.getnews.co.kr/news/articleView.html?idxno=892103": {
+"date": "2026-12-28 09:26",
+"desc": "정부가 발표한 세제개편안이 내년부터 본격 시행되는 상황엣 보유세 상승 등을 우려한 임대인들이 전세 물건을 월세로 내놓는 경우가 오르면서 전세 대비 월세 물건 상승 속도가 가팔라다는 분석이 나온다. 반면...",
+"q": "전세임대",
+"src": "getnews.co.kr",
+"title": "고가주택 보유세 부담 컸나... 서울 아파트 월세 물건이 더 늘었다",
+"url": "https://www.getnews.co.kr/news/articleView.html?idxno=892103"
 },
 "https://www.gokorea.kr/news/articleView.html?idxno=890616": {
 "date": "2026-12-26 20:18",
@@ -1199,6 +1215,14 @@
 "title": "LH도 전국 15곳 9000가구 내놓는다",
 "url": "https://www.hankyung.com/article/2026122741951"
 },
+"https://www.hankyung.com/article/2026122742841": {
+"date": "2026-12-27 20:37",
+"desc": "공공분양이 3만5000가구, 공공임대가 2만1000가구를 차지한다. 공공분양 물량은 지역별로 경기 2만7000가구... 996가구가 공급될 예정이다. 분양 일정과 가격 등 세부 조건은 추후 입주자 모집 공고에서 확인할 수 있다.",
+"q": "LH 임대 공고",
+"src": "hankyung.com",
+"title": "LH, 수도권에 3만5000가구 내놓는다",
+"url": "https://www.hankyung.com/article/2026122742841"
+},
 "https://www.hidomin.com/news/articleView.html?idxno=735410": {
 "date": "2026-12-26 11:10",
 "desc": "특히 입주자대표회의 운영과 관리·감독 업무를 내실 있게 추진하고, 지역밀착형 매입임대주택사업과 공동주택시설물 지원사업을 적극적으로 추진해 시민들의 주거 안정과 정주 여건 개선에 기여한 점이 좋은 평가로...",
@@ -1223,6 +1247,14 @@
 "title": "국회입법조사처 \"LH 조직 분리보다 기능 재정립 우선\"",
 "url": "https://www.idomin.com/news/articleView.html?idxno=2023021"
 },
+"https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527001": {
+"date": "2026-12-28 09:04",
+"desc": "주거 상담부터 공공임대주택 입주 지원, 긴급 주거비 연계까지 이들의 손길은 주거복지의 다양한 현장에 닿아... '나홀로 고시원' 생활 건강악화 중년, 전세사기 거처를 잃은 청년 상담 주거급여플러스 신청하는 시민들....",
+"q": "전세임대",
+"src": "ilyoseoul.co.kr",
+"title": "[희망기획: 희망人, 미래를 바꾸는 보통사람들-⑯] 주거복지센터 상담원",
+"url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527001"
+},
 "https://www.imaeil.com/page/view/2026122311333423415": {
 "date": "2026-12-23 11:34",
 "desc": "기존 입주자의 자격과 임대 조건은 바뀌지 않는다. LH는 모집 예정 단지와 물량, 입주 가능 시기를 공고 전에 공개하고 LH청약플러스와 민간 플랫폼으로 모집 정보를 안내할 예정이다.",
@@ -1230,6 +1262,14 @@
 "src": "imaeil.com",
 "title": "3개월 이상 빈 임대주택, 소득·자산 안 보고 무주택자에 공급",
 "url": "https://www.imaeil.com/page/view/2026122311333423415"
+},
+"https://www.imaeil.com/page/view/2026122807231342346": {
+"date": "2026-12-28 07:24",
+"desc": "이 대통령은 \"공급의 질도 바뀔 것\"이라며 \"추가 세수를 활용해 중산층용 공적임대주택과 지분매입·수익공유형 분양주택 등 실용적 저가 주택을 신속 대량 공급하는 정책은 흔들림 없이 강력하게 계속된다\"고 밝혔다. 집값...",
+"q": "매입임대",
+"src": "imaeil.com",
+"title": "\"집값 폭락해도 개입 안한다\"는 李…\"민간 건설 위축되면 미분양 전부 ...",
+"url": "https://www.imaeil.com/page/view/2026122807231342346"
 },
 "https://www.industrynews.co.kr/news/articleView.html?idxno=92155": {
 "date": "2026-12-24 00:02",
@@ -1295,14 +1335,6 @@
 "title": "광주 북구, 주거복지 평가 우수 지자체 선정…국토부 장관상",
 "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000096686"
 },
-"https://www.job-post.co.kr/news/articleView.html?idxno=247006": {
-"date": "2026-12-22 11:54",
-"desc": "광진구는 저층주택과 다세대주택이 밀집한 지역이 많아 주차공간 부족에 따른 주민 불편이 지속돼 왔다.... 주차공간을 꾸준히 확보하고 쾌적한 주거환경을 조성해 살기 편한 행복광진을 만들어 나가겠다\"고 말했다.",
-"q": "행복주택",
-"src": "job-post.co.kr",
-"title": "광진구, 올해 주차공간 581면 추가 확보…주택가·전통시장 주차난 해소",
-"url": "https://www.job-post.co.kr/news/articleView.html?idxno=247006"
-},
 "https://www.joongang.co.kr/article/25490047": {
 "date": "2026-12-23 05:00",
 "desc": "아파트 소유권은 그대로 유지하면서 임대 물량을 늘릴 수 있다는 게 정부의 판단이다. 전월세 정책대출 요건도 완화한다. 청년 버팀목 전세대출과 보증부 월세대출 지원 연령을 만 34세에서 39세까지 확대하고...",
@@ -1318,22 +1350,6 @@
 "src": "joongangenews.com",
 "title": "광주 광산구, 공공임대 빈집을 회복 공간으로…주거복지대상 국무총리...",
 "url": "https://www.joongangenews.com/news/articleView.html?idxno=572954"
-},
-"https://www.kbmaeil.com/article/20261222500487": {
-"date": "2026-12-22 14:50",
-"desc": "한국토지주택공사(LH)의 기존 매입임대주택을 활용하는 포항형 천원주택과는 공급 방식이 다르다. 조달청... 지난 16일에는 총공사비 2억3360만3000원 규모의 전기공사 입찰공고를 냈으며 오는 24일 개찰할 예정이다....",
-"q": "LH 임대 공고",
-"src": "kbmaeil.com",
-"title": "포항 장성동 청년징검다리주택, 이르면 내년 12월 입주",
-"url": "https://www.kbmaeil.com/article/20261222500487"
-},
-"https://www.kgnews.co.kr/news/article.html?no=924852": {
-"date": "2026-12-22 16:44",
-"desc": "남양주 사회주택·여주 구양리 햇빛소득마을·안성 의료복지사협 잇달아 점검 도, 2030년까지 경기햇빛마을... 주민들은 이 수익을 마을 공용 ‘행복버스’ 운행과 주민 무료급식, 문화생활 지원 등 마을복지에...",
-"q": "행복주택",
-"src": "kgnews.co.kr",
-"title": "주거에서 에너지·돌봄까지…추미애 지사, 주민 주도 지역공동체 현장 ...",
-"url": "https://www.kgnews.co.kr/news/article.html?no=924852"
 },
 "https://www.kgnews.co.kr/news/article.html?no=925091": {
 "date": "2026-12-27 15:28",
@@ -1390,14 +1406,6 @@
 "src": "kmib.co.kr",
 "title": "월소득 1299만원 4인 가구도 공공임대",
 "url": "https://www.kmib.co.kr/article/20261222502112"
-},
-"https://www.korea.kr/news/policyNewsView.do?newsId=148978482&call_from=naver_news": {
-"date": "2026-12-22 13:46",
-"desc": "부산 해운대구 벡스코에서 열린 '2026 KB굿잡 부산 잡(JOB) 페스티벌'에서 구직자들이 채용공고 게시판을... 3개월 이상 비어 있는 LH 공적임대주택에는 소득·자산 기준을 한시적으로 적용하지 않는 등 공실을 줄이고...",
-"q": "LH 임대 공고",
-"src": "korea.kr",
-"title": "내년 민생에 50조 원 투입…소득·금융·주거 '3대 프로젝트' 추진",
-"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978482&call_from=naver_news"
 },
 "https://www.korea.kr/news/policyNewsView.do?newsId=148978501&call_from=naver_news": {
 "date": "2026-12-22 17:06",
@@ -1647,13 +1655,13 @@
 "title": "강남 단독주택촌에 26층 아파트 조성…일원·성산동 총1587가구 공급",
 "url": "https://www.mt.co.kr/estate/2026/12/27/2026122709313737589"
 },
-"https://www.munhwa.com/article/11640483?ref=naver": {
-"date": "2026-12-22 11:57",
-"desc": "임대료는 시세의 80~90%로, 미성년 자녀가 있으면 75~85%로 낮아진다. 노후주택 48만 가구의 개보수를 지원하고 181만 가구에 주거급여를 지급한다. 일반 버팀목 전세대출 대상 주택의 보증금 상한은 수도권 3억...",
+"https://www.mt.co.kr/opinion/2026/12/28/2026122717024291359": {
+"date": "2026-12-28 04:05",
+"desc": "그러나 이를 임대시장의 회복으로 읽기는 어렵다. 전월세 매물은 1년 전보다 2.4% 적고, 통상적인 계약 주기인 2년 전과 견주면 전세는 28.3% 감소했다. 늘어난 물량의 60%는 월세다. 증가분은 새집 입주가 몰린 성북·은평 등...",
 "q": "전세임대",
-"src": "munhwa.com",
-"title": "내년 경제정책 ‘성장 → 민생회복’ 전환… 주거 35조·일자리 11조 푼...",
-"url": "https://www.munhwa.com/article/11640483?ref=naver"
+"src": "mt.co.kr",
+"title": "[사설]매물 증가에 가려진 임대 공급의 그늘",
+"url": "https://www.mt.co.kr/opinion/2026/12/28/2026122717024291359"
 },
 "https://www.naeil.com/news/read/613513?ref=naver": {
 "date": "2026-12-24 08:02",
@@ -1726,6 +1734,14 @@
 "src": "news1.kr",
 "title": "내년 서울 등록임대 4만4380가구 만기…집값 더 끌어내리나",
 "url": "https://www.news1.kr/realestate/general/6398668"
+},
+"https://www.news1.kr/society/incident-accident/6399341": {
+"date": "2026-12-28 06:00",
+"desc": "소봄이 기자 올해 가장 후회되는 선택은 '주식을 안 판 것', 가장 행복했던 기억은 '사랑하는 사람과 떠난 여행', 처음 도전한 일은 '주택 청약'. 2027년을 나흘 앞두고 청년들이 자신만의 방식으로 지난 1년을 돌아보고 있다....",
+"q": "행복주택",
+"src": "news1.kr",
+"title": "\"주식 안 판 것 후회\" \"첫 도전은 주택청약\"…청년들 SNS서 한 해 결산",
+"url": "https://www.news1.kr/society/incident-accident/6399341"
 },
 "https://www.news2day.co.kr/article/20261223500304": {
 "date": "2026-12-23 17:00",
@@ -1894,14 +1910,6 @@
 "src": "newstnt.com",
 "title": "진안군, 안천면에 공공임대주택 30호 조성... 인구 유입 기대",
 "url": "https://www.newstnt.com/news/articleView.html?idxno=735895"
-},
-"https://www.newsworks.co.kr/news/articleView.html?idxno=907715": {
-"date": "2026-12-22 16:48",
-"desc": "건설임대는 입주 2년 6개월 전, 신축매입임대는 착공 직후부터 입주자를 모집한다. 내년 수도권 모집 물량은 최대 4만4000호다. 민간 공급을 유도하기 위한 세제·금융 지원도 추진한다. 10년 이상 건설임대주택을 30호...",
-"q": "매입임대",
-"src": "newsworks.co.kr",
-"title": "내년 공적주택 21만8000호 공급…홍지선 \"재정 충분히 뒷받침\"",
-"url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907715"
 },
 "https://www.newsworks.co.kr/news/articleView.html?idxno=908100": {
 "date": "2026-12-24 17:52",
@@ -2087,14 +2095,6 @@
 "title": "[분양 캘린더] 검단 서해그랑블 라비에 등 전국 10곳서 3432가구 청약",
 "url": "https://www.sentv.co.kr/article/view/sentv202612240096"
 },
-"https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222500172?wlog_tag3=naver": {
-"date": "2026-12-22 15:13",
-"desc": "이어 하남교산 A5블록 등 뉴홈 입주예정자들의 전용모기지 대출 한도와 관련해 소액임차보증금 공제(방공제)로 인한 자금 확보의 어려움을 짚고, 공공분양주택의 도입 목적과 실거주 상황을 반영한 제도 개선이 필요하다는...",
-"q": "공공분양 뉴홈",
-"src": "seoul.co.kr",
-"title": "조창민 하남시의회 부의장, 뉴홈 입주예정자와 다시 머리 맞대… 청년·...",
-"url": "https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222500172?wlog_tag3=naver"
-},
 "https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/12/23/20261223500198?wlog_tag3=naver": {
 "date": "2026-12-23 16:11",
 "desc": "이에 따라 서울시가 예산의 범위에서 중장년층의 대출이자와 임대료 부담을 덜어주는 사업을 추진할 수 있는 근거가 마련됐다. 전세보증금 반환보증 보증료 지원에 관한 조항은 동일한 사업의 지원 근거가 다른 조례에...",
@@ -2166,6 +2166,14 @@
 "src": "smartbizn.com",
 "title": "[분양캘린더] 연말 분양시장 3432가구 출격···청주·진주에 쏠리는 눈",
 "url": "https://www.smartbizn.com/news/articleView.html?idxno=163552"
+},
+"https://www.smartbizn.com/news/articleView.html?idxno=163564": {
+"date": "2026-12-28 07:42",
+"desc": "보인다\"며 \"임대주택 공급 확대가 병행돼야 시장 안정 효과를 기대할 수 있다\"고 말했다. 정책대출 수요 증가에 대응할 재원 마련도 변수다. 내년 주택도시기금의 디딤돌·버팀목 등 주택구입 및 전세자금 융자사업...",
+"q": "전세임대",
+"src": "smartbizn.com",
+"title": "버팀목 대출 확대에도 높아지는 전세 문턱···목돈 없는 무주택자는 ...",
+"url": "https://www.smartbizn.com/news/articleView.html?idxno=163564"
 },
 "https://www.sportschosun.com/entertainment/2026-12-27/202612270100152290011467": {
 "date": "2026-12-27 07:14",
@@ -2374,14 +2382,6 @@
 "src": "youthdaily.co.kr",
 "title": "[르포] 크리스마스에도 가시지 않는 '냉기'…주거 사각지대 청년의 '겨...",
 "url": "https://www.youthdaily.co.kr/news/article.html?no=231669"
-},
-"https://www.ytn.co.kr/_ln/0102_202612221635074367": {
-"date": "2026-12-22 16:35",
-"desc": "정부는 내년 3만 호를 시작으로, 오는 2030년까지 보편형 공공임대주택 19만 3천 호를 공급할 계획입니다. 이 밖에도 정부는 전월세 시장 안정과 세입자들의 주거비 부담 완화를 위해 버팀목 전세대출의 요건을...",
-"q": "전세임대",
-"src": "ytn.co.kr",
-"title": "월 소득 1,299만 원 4인 가구도 공공임대 입주 가능",
-"url": "https://www.ytn.co.kr/_ln/0102_202612221635074367"
 },
 "https://www.ytn.co.kr/_ln/0102_202612221805312231": {
 "date": "2026-12-22 18:05",
