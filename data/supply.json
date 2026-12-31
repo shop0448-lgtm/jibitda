@@ -87970,6 +87970,232 @@
 }
 ]
 },
+"2015122300021271": {
+"fetched": "2026-12-31",
+"lists": [
+{
+"cols": {
+"CNP_NM": "지자체명",
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SX_PP_DS_NM": "전용여부"
+},
+"rows": [
+{
+"CNP_NM": "대구광역시",
+"DNG_HS_ADR": "대구 중구",
+"LTR_SPL_RMNO": "1",
+"QUP_CNT": "5",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "대구광역시",
+"DNG_HS_ADR": "대구 동구",
+"LTR_SPL_RMNO": "18",
+"QUP_CNT": "54",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "대구광역시",
+"DNG_HS_ADR": "대구 서구",
+"LTR_SPL_RMNO": "4",
+"QUP_CNT": "12",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "대구광역시",
+"DNG_HS_ADR": "대구 남구",
+"LTR_SPL_RMNO": "28",
+"QUP_CNT": "84",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "대구광역시",
+"DNG_HS_ADR": "대구 북구",
+"LTR_SPL_RMNO": "105",
+"QUP_CNT": "315",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "대구광역시",
+"DNG_HS_ADR": "대구 수성구",
+"LTR_SPL_RMNO": "25",
+"QUP_CNT": "75",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "대구광역시",
+"DNG_HS_ADR": "대구 달서구",
+"LTR_SPL_RMNO": "14",
+"QUP_CNT": "42",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "경상북도",
+"DNG_HS_ADR": "경북 포항시",
+"LTR_SPL_RMNO": "18",
+"QUP_CNT": "54",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "경상북도",
+"DNG_HS_ADR": "경북 경주시",
+"LTR_SPL_RMNO": "2",
+"QUP_CNT": "6",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "경상북도",
+"DNG_HS_ADR": "경북 김천시",
+"LTR_SPL_RMNO": "8",
+"QUP_CNT": "24",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "경상북도",
+"DNG_HS_ADR": "청년매입임대(경북구미시)",
+"LTR_SPL_RMNO": "8",
+"QUP_CNT": "24",
+"SX_PP_DS_NM": "해당없음"
+},
+{
+"CNP_NM": "경상북도",
+"DNG_HS_ADR": "경북 경산",
+"LTR_SPL_RMNO": "40",
+"QUP_CNT": "120",
+"SX_PP_DS_NM": "해당없음"
+}
+]
+}
+]
+},
+"2015122300021272": {
+"fetched": "2026-12-31",
+"lists": [
+{
+"cols": {
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SGG_NM": "지자체명"
+},
+"rows": [
+{
+"DNG_HS_ADR": "대구 서구",
+"LTR_SPL_RMNO": "10",
+"QUP_CNT": "30",
+"SGG_NM": "대구광역시 서구"
+},
+{
+"DNG_HS_ADR": "대구 남구",
+"LTR_SPL_RMNO": "12",
+"QUP_CNT": "36",
+"SGG_NM": "대구광역시 남구"
+},
+{
+"DNG_HS_ADR": "대구 북구",
+"LTR_SPL_RMNO": "9",
+"QUP_CNT": "27",
+"SGG_NM": "대구광역시 북구"
+},
+{
+"DNG_HS_ADR": "대구 수성구",
+"LTR_SPL_RMNO": "19",
+"QUP_CNT": "57",
+"SGG_NM": "대구광역시 수성구"
+},
+{
+"DNG_HS_ADR": "경북 포항시",
+"LTR_SPL_RMNO": "17",
+"QUP_CNT": "51",
+"SGG_NM": "경상북도 포항시"
+},
+{
+"DNG_HS_ADR": "경북 경주시",
+"LTR_SPL_RMNO": "2",
+"QUP_CNT": "6",
+"SGG_NM": "경상북도 경주시"
+},
+{
+"DNG_HS_ADR": "경북 김천시",
+"LTR_SPL_RMNO": "3",
+"QUP_CNT": "9",
+"SGG_NM": "경상북도 김천시"
+},
+{
+"DNG_HS_ADR": "경북 구미시",
+"LTR_SPL_RMNO": "23",
+"QUP_CNT": "69",
+"SGG_NM": "경상북도 구미시"
+}
+]
+}
+]
+},
+"2015122300021273": {
+"fetched": "2026-12-31",
+"lists": [
+{
+"cols": {
+"DNG_HS_ADR": "주택정보",
+"LTR_SPL_RMNO": "공급호수",
+"QUP_CNT": "모집인원",
+"SGG_NM": "지자체명"
+},
+"rows": [
+{
+"DNG_HS_ADR": "대구 중구",
+"LTR_SPL_RMNO": "2",
+"QUP_CNT": "6",
+"SGG_NM": "대구광역시 중구"
+},
+{
+"DNG_HS_ADR": "대구 동구",
+"LTR_SPL_RMNO": "13",
+"QUP_CNT": "39",
+"SGG_NM": "대구광역시 동구"
+},
+{
+"DNG_HS_ADR": "대구 서구",
+"LTR_SPL_RMNO": "1",
+"QUP_CNT": "3",
+"SGG_NM": "대구광역시 서구"
+},
+{
+"DNG_HS_ADR": "대구 남구",
+"LTR_SPL_RMNO": "3",
+"QUP_CNT": "9",
+"SGG_NM": "대구광역시 남구"
+},
+{
+"DNG_HS_ADR": "대구 북구",
+"LTR_SPL_RMNO": "10",
+"QUP_CNT": "30",
+"SGG_NM": "대구광역시 북구"
+},
+{
+"DNG_HS_ADR": "대구 수성구",
+"LTR_SPL_RMNO": "8",
+"QUP_CNT": "24",
+"SGG_NM": "대구광역시 수성구"
+},
+{
+"DNG_HS_ADR": "대구 달서구",
+"LTR_SPL_RMNO": "9",
+"QUP_CNT": "27",
+"SGG_NM": "대구광역시 달서구"
+},
+{
+"DNG_HS_ADR": "경북 경산",
+"LTR_SPL_RMNO": "14",
+"QUP_CNT": "42",
+"SGG_NM": "경상북도 경산시"
+}
+]
+}
+]
+},
 "2015122300021274": {
 "fetched": "2026-12-31",
 "lists": [
