@@ -7,14 +7,6 @@
 "title": "국내 첫 영구임대 하계5단지 재정비 착공… 49층 1336세대로 변신",
 "url": "http://mcnews.co.kr/87098"
 },
-"http://news.lghellovision.net/news/articleView.html?idxno=567354": {
-"date": "2026-12-29 09:00",
-"desc": "김포시는 공공임대주택의 경우 취득세와 재산세를 받지 못해 공공 인프라 구축과 유지비를 오롯이 지자체가 떠안아야 하는 문제도 걱정하고 있습니다. 현행법상 최소 기준인 35%만 공공임대로 들어와도 약 1,115억 원의...",
-"q": "공공임대주택",
-"src": "lghellovision.net",
-"title": "[되돌아보는 2026] 김포 주택공급 폭탄과 김포FC 83억 횡령",
-"url": "http://news.lghellovision.net/news/articleView.html?idxno=567354"
-},
 "http://www.areyou.co.kr/news/articleView.html?idxno=100508": {
 "date": "2026-12-31 15:04",
 "desc": "LH가 보유한 지분에 대해서는 주변 전세 시세의 80% 수준으로 임대료를 납부한다. 주택 타입은 일반... 이달 30일 입주자모집공고 후 2027년 1월 25~27일 접수, 2월 당첨자 발표, 5~6월 계약 체결 예정이다. 한편, 이곳은...",
@@ -374,6 +366,14 @@
 "src": "sbs.co.kr",
 "title": "경매서 집 뺏긴 전세사기 피해자…공공임대 우선권 준다",
 "url": "https://biz.sbs.co.kr/article_hub/20000356039?division=NAVER"
+},
+"https://biz.sbs.co.kr/article_hub/20000356297?division=NAVER": {
+"date": "2027-01-02 11:13",
+"desc": "2일 부동산 전문 리서치업체 리얼투데이에 따르면 1월 첫째 주 전국 6개 단지에서 총 2천83가구(조합원 취소분 포함·행복주택 제외)가 분양에 나섭니다. 서울에서만 4개 단지, 1천921가구가 공급돼 전체 분양 물량의...",
+"q": "행복주택",
+"src": "sbs.co.kr",
+"title": "새해 첫주 디에이치 반포124 등 전국 2천여가구 청약",
+"url": "https://biz.sbs.co.kr/article_hub/20000356297?division=NAVER"
 },
 "https://daily.hankooki.com/news/articleView.html?idxno=1440519": {
 "date": "2026-12-31 10:32",
@@ -799,14 +799,6 @@
 "title": "서울시 2027년 주택 정책 목표 ’전·월세 시장 안정’",
 "url": "https://www.chosun.com/national/national_general/2026/12/31/TZ6QYP7NEJCA3DYTEUSHSX7IGY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
 },
-"https://www.cnbizm.com/news/articleView.html?idxno=326225": {
-"date": "2026-12-28 21:20",
-"desc": "사회주택은 민간 사회적경제주체가 시세 80% 이하로 공급하는 장기 공공임대주택이다. 서울시가 2022년 8월 신규 공급을 중단하고 기존 사업장 관리에 집중하는 만큼, 이번 개정은 운영 단계의 안전망을 보완하는 의미를...",
-"q": "공공임대주택",
-"src": "cnbizm.com",
-"title": "서울시의회 이정미 의원, 사회주택 사업자 사전 검증부터 사후관리까지...",
-"url": "https://www.cnbizm.com/news/articleView.html?idxno=326225"
-},
 "https://www.cnbizm.com/news/articleView.html?idxno=326590": {
 "date": "2027-01-01 17:10",
 "desc": "종전 물량 640세대는 통합공공임대주택으로, 추가 696세대는 장기전세주택 209세대와 미리내집 487세대로 공급된다. 2031년 11월 준공과 2032년 입주가 목표다. 미리내집은 서울시가 저출산 대응을 위해 신혼부부에게...",
@@ -1007,14 +999,6 @@
 "title": "[신년사] 김성은 대한주택건설협회장 \"주택산업 정상화와 재도약의 원년...",
 "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309861"
 },
-"https://www.fnnews.com/news/202612290824425613": {
-"date": "2026-12-29 08:30",
-"desc": "이 가운데 27.5%(6157가구)는 청년안심주택 등 임대 물량이어서, 가족 단위 전세 수요자가 체감하는 공급 부족은 더 클 것이라는 분석이 나온다. 강남권은 신규 공급이 특히 제한적이라 전월세 수급 불균형이 심해질 수...",
-"q": "전세임대",
-"src": "fnnews.com",
-"title": "강남 신축 쥐려면…새해엔 급매·청약·보류지 주목",
-"url": "https://www.fnnews.com/news/202612290824425613"
-},
 "https://www.fnnews.com/news/202612291857301058": {
 "date": "2026-12-29 18:59",
 "desc": "이날 대한주택임대인협회는 헌법재판소 앞에서 기자회견을 열고 정부 8·3 세제개편안에 따라 조정대상지역 내 매입임대아파트의 양도소득세 중과배제 특례를 축소·폐지하는 소득세법 시행령 개정에 대한 헌법소원을...",
@@ -1071,14 +1055,6 @@
 "title": "양구군, 양구읍에 청년·신혼부부 임대주택 건립",
 "url": "https://www.g1tv.co.kr/news?mid=1_207_5&newsid=353082"
 },
-"https://www.globalepic.co.kr/view.php?ud=202612281949568605edd30536f5_29": {
-"date": "2026-12-28 19:50",
-"desc": "경북 청도군 청도읍 옛 읍사무소 터에 짓는 생활혁신센터·행복주택 복합개발의 총사업비 394억 원 가운데 군비는 147억 원으로 37.3%를 차지한다. 청도군이 2026년 12월 28일 밝힌 재원 내역을 나눠 보면 여섯 갈래...",
-"q": "행복주택",
-"src": "globalepic.co.kr",
-"title": "청도 생활혁신센터·행복주택 394억 중 군비 147억, 37.3%",
-"url": "https://www.globalepic.co.kr/view.php?ud=202612281949568605edd30536f5_29"
-},
 "https://www.globalepic.co.kr/view.php?ud=202612311010093711edd30d5bb7_29": {
 "date": "2026-12-31 10:12",
 "desc": "전체 1,336세대 가운데 기존 물량과 같은 640세대는 통합공공임대주택으로 공급된다. 전체의 47.9%다. 나머지 696세대는 신혼부부를 위한 미리내집 487세대와 장기전세주택 209세대로 나뉜다. 미리내집이 전체의 36....",
@@ -1086,14 +1062,6 @@
 "src": "globalepic.co.kr",
 "title": "하계5단지 영구임대 640세대, 1,336세대로 재정비 착공…108.8% 늘어",
 "url": "https://www.globalepic.co.kr/view.php?ud=202612311010093711edd30d5bb7_29"
-},
-"https://www.gukjenews.com/news/articleView.html?idxno=3795010": {
-"date": "2026-12-29 08:42",
-"desc": "청도군은 청도읍 고수리 일원의 구도심 도시재생 뉴딜사업 핵심 사업인 '생활혁신센터 및 행복주택 복합개발사업'을 2027년 상반기 입주 목표로 추진하고 있다. 입주 목표 시점은 2027년 6월이다. 사업은 2019년 10월...",
-"q": "행복주택",
-"src": "gukjenews.com",
-"title": "청도군, 생활혁신센터·행복주택 복합개발사업 2027년 6월 입주 목표",
-"url": "https://www.gukjenews.com/news/articleView.html?idxno=3795010"
 },
 "https://www.gukjenews.com/news/articleView.html?idxno=3795187": {
 "date": "2026-12-29 10:20",
@@ -1263,14 +1231,6 @@
 "title": "주거중심형 복합개발 기준 확정…역세권 문턱 낮췄지만 용적률은 '바늘...",
 "url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63867"
 },
-"https://www.idaegu.co.kr/news/articleView.html?idxno=569702": {
-"date": "2026-12-28 21:24",
-"desc": "또한 지역밀착형 매입임대주택사업과 공동주택시설물 지원사업을 적극 추진해 주거 안정과 정주 여건 개선에 기여했으며 주거대책 태스크포스(TF)를 운영해 다양한 주거 현안에도 대응했다.",
-"q": "매입임대",
-"src": "idaegu.co.kr",
-"title": "문경시, 경북도 주택행정평가 최우수 기관 선정",
-"url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569702"
-},
 "https://www.idaegu.com/news/articleView.html?idxno=668053": {
 "date": "2026-12-29 14:50",
 "desc": "2025년 11월 입주자 모집 공고를 거쳐 2026년 4월 임대계약을 마쳤으며, 입주 자격에 따라 대학생·청년은... 이후 청도군은 공동사업시행자인 한국토지주택공사(LH)와 재설계 및 행정절차를 거쳐 2024년 11월 대보건설을...",
@@ -1287,14 +1247,6 @@
 "title": "HUG, 든든전세주택 900호 공급…올해 공급량 '두 배' 확대",
 "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92506"
 },
-"https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880160.html": {
-"date": "2026-12-29 07:02",
-"desc": "공공지원 민간임대주택 공급을 확대하는 과정에서 주택도시보증공사(HUG)의 금융지원 역할이 커지고 있다. 기존 프로젝트파이낸싱(PF) 대출 보증에 더해 허브리츠 회사채 보증, 리코본드 발행 등 자본시장을 활용한...",
-"q": "공공임대주택",
-"src": "investchosun.com",
-"title": "[Invest]HUG 보증에 기대는 임대리츠…커지는 재무 부담은 과제",
-"url": "https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880160.html"
-},
 "https://www.jasm.co.kr/news/view/329555/?sc=Naver": {
 "date": "2026-12-30 17:08",
 "desc": "입주 기간 LH 보유 지분에 대해서는 주변 전세 시세의 80% 수준으로 임대료를 납부한다. LH는 지분적립형... 30일 LH 청약플러스에 입주자 모집공고를 하고 접수는 내년 1월25∼27일에 받는다. 고양 창릉...",
@@ -1302,6 +1254,14 @@
 "src": "jasm.co.kr",
 "title": "LH, 고양 창릉에 지분적립형 284가구 공급…3기 신도시 최초",
 "url": "https://www.jasm.co.kr/news/view/329555/?sc=Naver"
+},
+"https://www.jasm.co.kr/news/view/329739/?sc=Naver": {
+"date": "2027-01-02 11:54",
+"desc": "2일 부동산 전문 리서치업체 리얼투데이에 따르면 1월 첫째 주 전국 6개 단지에서 총 2083가구(조합원 취소분 포함·행복주택 제외)가 분양에 나선다. 서울에서만 4개 단지, 1921가구가 공급돼 전체 분양 물량의 92.2...",
+"q": "행복주택",
+"src": "jasm.co.kr",
+"title": "[부동산 캘린더] 새해 첫주 전국 2083가구 청약…디에이치 반포124 등",
+"url": "https://www.jasm.co.kr/news/view/329739/?sc=Naver"
 },
 "https://www.jbnews.com/news/articleView.html?idxno=1519168": {
 "date": "2026-12-30 16:12",
@@ -1350,6 +1310,14 @@
 "src": "kado.net",
 "title": "중앙행정기관 44곳 세종 이전…분양주택 6만2000호 공급",
 "url": "https://www.kado.net/news/articleView.html?idxno=2094486"
+},
+"https://www.kado.net/news/articleView.html?idxno=2095062": {
+"date": "2027-01-02 11:33",
+"desc": "이번 사업은 올해 토지 매입 및 건축기획 용역을 시작으로 2030년 준공을 목표로 한다. 특히, 이번 사업은... 군은 앞서 민선 9기 시작과 함께 선제 대응 차원에서 지난해 10월 이미 강원형 청년 채움 공공임대주택 사업...",
+"q": "매입임대",
+"src": "kado.net",
+"title": "고성군 청년 중심 특화주택 공모사업 선정",
+"url": "https://www.kado.net/news/articleView.html?idxno=2095062"
 },
 "https://www.kgnews.co.kr/news/article.html?no=925594": {
 "date": "2026-12-29 15:46",
@@ -1439,6 +1407,14 @@
 "title": "[단독] 여주 세종대왕릉역에 청년·고령자 주택 300호…국토부 공모 선...",
 "url": "https://www.kyeonggi.com/article/20261230580504"
 },
+"https://www.kyeonggi.com/article/20270102580095": {
+"date": "2027-01-02 17:05",
+"desc": "다만 최근 2년간 공용시설물 유지·보수 보조금을 지원받았거나 최근 10년 이내 동일 사업으로 중복 신청한 공동주택, 정비구역 내 공동주택, 공공임대아파트, 위반건축물로 등재된 공동주택 등은 지원 대상에서...",
+"q": "공공임대주택",
+"src": "kyeonggi.com",
+"title": "부천시, 노후 공동주택 보조금 최대 2천500만원 지원",
+"url": "https://www.kyeonggi.com/article/20270102580095"
+},
 "https://www.kyeongin.com/article/1777844": {
 "date": "2026-12-29 10:32",
 "desc": "이 같은 현장 실적을 토대로 군은 이달 초 양평읍 소재 행복주택 1층에 ‘양평군 주거복지센터’를 개소하며 전담 지원체계를 한 단계 끌어올렸다. 센터는 ▲주거취약계층 발굴·상담 ▲공공임대주택 등 제도 안내...",
@@ -1463,6 +1439,14 @@
 "title": "경기도 “주택 공급 계획에 지역여건 반영… 지방정부 권한 확대해야”",
 "url": "https://www.kyeongin.com/article/1778082"
 },
+"https://www.kyeongin.com/article/1778101": {
+"date": "2027-01-02 11:36",
+"desc": "통상 대규모 아파트 입주가 시작되면 잔금마련 등을 위해 집주인들이 전세 등 임차매물을 내놓으면서... 올해초 입주물량은 최소 2년전 분양한 단지인 만큼 임대시장에 매물로 출현할 가능성이 크다. 현재 도내...",
+"q": "전세임대",
+"src": "kyeongin.com",
+"title": "평택은 입주 폭탄, 광명은 전월세 가뭄… 경기 임대차 ‘온도차’",
+"url": "https://www.kyeongin.com/article/1778101"
+},
 "https://www.lawissue.co.kr/view.php?ud=20261230170829724667191f6c6e_12": {
 "date": "2026-12-30 17:10",
 "desc": "LH는 30일 고양창릉 S-2블록에 대한 입주자 모집공고를 실시한다고 밝혔다. 이번 공급은... LH가 보유한 지분에 대해서는 주변 전세 시세의 80% 수준으로 임대료를 납부한다. 단지는 지하 2층~지상 29층, 15개동...",
@@ -1478,6 +1462,14 @@
 "src": "lawissue.co.kr",
 "title": "경기도, 공공주택지구 지정 권한 330만㎡ 미만으로 확대 제안… 신도시...",
 "url": "https://www.lawissue.co.kr/view.php?ud=202612311631094265d94aa4ada6_12"
+},
+"https://www.lawissue.co.kr/view.php?ud=202701021109392032204ead0791_12": {
+"date": "2027-01-02 11:12",
+"desc": "주택의 미등기 전세에는 주택임대차보호법 제12조가 적용된다. 계약서 원본을 계속 보관하는 것이 임대차 효력의 존속 요건은 아니지만, 소송에서는 계약 성립과 내용을 별도로 증명해야 한다. 반환청구를 준비할 때는 계약...",
+"q": "전세임대",
+"src": "lawissue.co.kr",
+"title": "전세금 반환소송, 계약서 원본 없어도 임대차 입증하면 청구 가능",
+"url": "https://www.lawissue.co.kr/view.php?ud=202701021109392032204ead0791_12"
 },
 "https://www.lawtv.kr/news/articleView.html?idxno=61856": {
 "date": "2026-12-30 09:40",
@@ -1543,6 +1535,14 @@
 "title": "[신년사] 김성은 대한주택건설협회장 \"주택산업 정상화와 재도약에 모든...",
 "url": "https://www.m-i.kr/news/articleView.html?idxno=2037503"
 },
+"https://www.m-i.kr/news/articleView.html?idxno=2037595": {
+"date": "2027-01-02 16:00",
+"desc": "2일 부동산 전문 리서치업체 리얼투데이에 따르면 1월 첫째 주 전국 6곳에서 총 2083가구(조합원 취소분 포함·행복주택 제외)가 청약 접수를 진행한다. 전체 공급 물량의 92.2%가 서울에 집중됐다. 현대건설은 오는...",
+"q": "행복주택",
+"src": "m-i.kr",
+"title": "새해 첫 분양 포문, '디에이치 반포124' 등 전국 2083가구 청약 접수",
+"url": "https://www.m-i.kr/news/articleView.html?idxno=2037595"
+},
 "https://www.mbceg.co.kr/post/143526": {
 "date": "2027-01-01 20:32",
 "desc": "고성군 거진읍에 들어서게 될 청년 공공임대주택의 국비와 도비 98억 원이 확보됐습니다. 고성군에 따르면 거진읍 청년 공공임대주택 사업이 국토교통부의 공모에 선정돼 국비 49억 원을 확보했습니다. 이에 따라...",
@@ -1574,14 +1574,6 @@
 "src": "megaeconomy.co.kr",
 "title": "LH, 고양창릉 S-2블록 1057가구 공급…3기 신도시 첫 지분적립형 분양",
 "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596904722444"
-},
-"https://www.metroseoul.co.kr/article/20261228501236": {
-"date": "2026-12-29 08:48",
-"desc": "청도군은 청도읍 고수리 일원에서 추진 중인 '생활혁신센터 및 행복주택 복합개발사업'이 2027년 상반기 입주를 목표로 순조롭게 진행되고 있다고 28일 밝혔다. 구도심 도시재생 뉴딜사업의 핵심 사업이다. 사업은 옛...",
-"q": "행복주택",
-"src": "metroseoul.co.kr",
-"title": "청도군, 생활혁신센터·행복주택 내년 상반기 입주…42세대 임대계약 완...",
-"url": "https://www.metroseoul.co.kr/article/20261228501236"
 },
 "https://www.metroseoul.co.kr/article/20261229501195": {
 "date": "2026-12-30 08:48",
@@ -1751,14 +1743,6 @@
 "title": "2027 청년 전세임대 2억4000만원·청년내일저축계좌 3.5만명… 신청방법",
 "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089702"
 },
-"https://www.newsis.com/view/NISX20261228_0003926479": {
-"date": "2026-12-29 00:00",
-"desc": "91억 5000만 원에 매입해 신축… 대지 176평·연면적 209평 대저택 송혜교가 현재 거주하는 곳은 서울 강남구... 공사 기간 중에는 한남동 고급 아파트를 임대해 머문 것으로 전해진다. 건축물대장 기준 새 단독주택은...",
-"q": "매입임대",
-"src": "newsis.com",
-"title": "'91억 매입 후 철거·신축'…송혜교가 사는 삼성동 200평대 단독주택",
-"url": "https://www.newsis.com/view/NISX20261228_0003926479"
-},
 "https://www.newsis.com/view/NISX20261229_0003927264": {
 "date": "2026-12-29 10:39",
 "desc": "대구도시개발공사가 공공임대주택 입주민 자동차 사고 피해가족 지원에 나선다. 이를 위해 대구도시개발공사는 자동차손해배상진흥원과 대구지역 공공임대 주택에 거주하는 자동차 사고 피해가족의 발굴 및 지원을 위한...",
@@ -1846,6 +1830,22 @@
 "src": "newsis.com",
 "title": "고창군, 청년·농촌유학 가족 공공임대주택 조성",
 "url": "https://www.newsis.com/view/NISX20261231_0003931732"
+},
+"https://www.newsis.com/view/NISX20270102_0003932586": {
+"date": "2027-01-02 12:31",
+"desc": "정 대표는 \"내년에 전세나 월세는 많이 오를 것 같다\"며 2028~2029년 입주 물량 감소도 우려했다.... 정 대표는 공공기관 지방 이전으로 확보하게 될 고가의 부지를 한국토지주택공사(LH)가 인수해 저렴한 임대주택을 공급할...",
+"q": "전세임대",
+"src": "newsis.com",
+"title": "강남 집값 떨어지는데 중저가 주택은 오른다…올해 부동산 시장 전망은",
+"url": "https://www.newsis.com/view/NISX20270102_0003932586"
+},
+"https://www.newsis.com/view/NISX20270102_0003932664": {
+"date": "2027-01-02 13:28",
+"desc": "경북 청도군 청도읍 고수리에 들어서는 행복주택 42가구가 오는 5월 입주를 시작한다. 2일 청도군에 따르면 생활혁신센터·행복주택 복합개발사업은 올해 상반기 준공 예정이다. 도시재생 뉴딜사업으로 추진되는...",
+"q": "행복주택",
+"src": "newsis.com",
+"title": "청도 행복주택 42가구 5월 입주…생활혁신센터도 상반기 준공",
+"url": "https://www.newsis.com/view/NISX20270102_0003932664"
 },
 "https://www.newspim.com/news/view/20261229000419": {
 "date": "2026-12-30 06:00",
@@ -2095,6 +2095,14 @@
 "title": "1일부터 ‘갭투자’ 1주택자 전세대출 막힌다…기존 대출도 연장 제한",
 "url": "https://www.segye.com/newsView/20270101506196?OutUrl=naver"
 },
+"https://www.segye.com/newsView/20270102504004?OutUrl=naver": {
+"date": "2027-01-02 16:19",
+"desc": "2일 부동산 전문 리서치업체 리얼투데이에 따르면 1월 첫째 주 전국 6개 단지에서 총 2083가구(조합원 취소분 포함·행복주택 제외)가 청약 일정에 돌입한다. 이 가운데 서울에서만 4개 단지, 1921가구가 공급돼...",
+"q": "행복주택",
+"src": "segye.com",
+"title": "‘디에이치 반포124’ 5일 1순위 청약…새해 첫 주 2083가구 공급",
+"url": "https://www.segye.com/newsView/20270102504004?OutUrl=naver"
+},
 "https://www.sejungilbo.com/news/articleView.html?idxno=61825": {
 "date": "2026-12-31 17:22",
 "desc": "부채와 임대주택 자산으로 계상하지 않은 것으로 나타났다. 감사원이 표본 점검한 41건 중 16건이... LH는 `24년 9월 개정된 전세사기피해자법 이후 경·공매로 매입한 피해주택에서 발생한 경매차익을 `25년부터...",
@@ -2110,6 +2118,14 @@
 "src": "sentv.co.kr",
 "title": "[분양 캘린더] 디에이치 반포124 등 전국 6곳서 2083가구 청약",
 "url": "https://www.sentv.co.kr/article/view/sentv202612310040"
+},
+"https://www.sentv.co.kr/article/view/sentv202701020020": {
+"date": "2027-01-02 14:14",
+"desc": "우선 청년층의 주거비 부담을 줄이기 위해 생애 최초 주택 구입 시 취득세 감면 한도를 100만원 상향하고... 지역사랑상품권 발행을 위한 국비 지원 규모는 지난해 1조1500억원에서 올해 2조5600억원으로 두 배 이상...",
+"q": "청년 주거 지원",
+"src": "sentv.co.kr",
+"title": "청년 첫 주택 취득세 300만원까지 감면…오피스텔도 포함",
+"url": "https://www.sentv.co.kr/article/view/sentv202701020020"
 },
 "https://www.seoul.co.kr/news/economy/estate/2027/01/01/20270101031002?wlog_tag3=naver": {
 "date": "2026-12-31 20:24",
@@ -2191,6 +2207,14 @@
 "title": "주거는 실수요자 중심으로, 자산은 국내 투자로···새해 달라지는 금...",
 "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426135"
 },
+"https://www.sisajournal-e.com/news/articleView.html?idxno=426168": {
+"date": "2027-01-02 16:12",
+"desc": "조합원 취소분을 포함하고 행복주택은 제외한 수치다. 이 가운데 디에이치 반포124 일반분양 물량이 1801가구로 전체의 86.5%를 차지한다. 나머지 5개 단지의 분양 물량을 모두 합친 282가구의 6.4배에 달한다....",
+"q": "행복주택",
+"src": "sisajournal-e.com",
+"title": "'초대어' 디에이치 반포124 청약 돌입···부동산 침체·대출 규제는 변...",
+"url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426168"
+},
 "https://www.slist.kr/news/articleView.html?idxno=793882": {
 "date": "2026-12-31 10:02",
 "desc": "입주 기간 LH 보유 지분에 대해서는 주변 전세 시세의 80% 수준으로 임대료를 납부한다. LH는 지분적립형 분양주택이 초기 자금이 부족한 청년·신혼부부 등 젊은 계층의 내 집 마련을 돕는 주거사다리 역할을 할...",
@@ -2238,14 +2262,6 @@
 "src": "straightnews.co.kr",
 "title": "[2026 청약 결산 3부작〈상〉] 통장의 심판 '쏠림'",
 "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318968"
-},
-"https://www.thebk.co.kr/news/articleView.html?idxno=313628": {
-"date": "2026-12-28 20:54",
-"desc": "내년 6월 입주를 앞둔 '생활혁신센터·행복주택 복합개발사업' 현장이다. 지난 2019년 국토교통부 도시재생 뉴딜사업에 뽑힌 지 8년 만이다. 현장에서 만난 고수리 상인 K(54) 씨는 \"2023년에 시공사가 바뀌고 공사가...",
-"q": "행복주택",
-"src": "thebk.co.kr",
-"title": "8년 기다림 끝에 다시 뛰는 청도 구도심… 내년 6월 '행정·주거 복합거...",
-"url": "https://www.thebk.co.kr/news/articleView.html?idxno=313628"
 },
 "https://www.tjb.co.kr/news05/bodo/view/id/107816": {
 "date": "2026-12-30 17:08",
@@ -2303,14 +2319,6 @@
 "title": "[신년사] 김성은 대한주택건설협회장 “지방 스트레스 DSR 적용 배제 추...",
 "url": "https://www.viva100.com/article/20261231500222"
 },
-"https://www.wikileaks-kr.org/news/articleView.html?idxno=197061": {
-"date": "2026-12-29 08:50",
-"desc": "임대아파트는 오랫동안 건설사가 꺼리던 상품이다. 집을 지어 바로 파는 일반분양보다 수익이 적고... 잇달아 매입했다. 대형 빌딩도 샀다. 2016년 숭례문 앞 옛 삼성생명 본관을 5750억원에 매입했다. 이 회장이...",
-"q": "매입임대",
-"src": "wikileaks-kr.org",
-"title": "[한국 건설, 80년의 기록]㉛ 남들이 꺼린 임대아파트로 일어선 부영…'...",
-"url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197061"
-},
 "https://www.wikitree.co.kr/articles/1185479": {
 "date": "2026-12-29 16:10",
 "desc": "전세는 임차인이 임대인에게 일정한 규모의 보증금을 맡기고 계약 기간 동안 거주한 뒤 계약이 종료되면 보증금을 돌려받는 방식이다. 매월 납부하는 임대료가 없다는 장점이 있지만 계약 종료 시 보증금을...",
@@ -2318,14 +2326,6 @@
 "src": "wikitree.co.kr",
 "title": "관리비 빼고도 월세 97만 원…서울 직장인들 주거비 부담 커졌다",
 "url": "https://www.wikitree.co.kr/articles/1185479"
-},
-"https://www.wsobi.com/news/articleView.html?idxno=400935": {
-"date": "2026-12-29 08:16",
-"desc": "서비스 이용은 '내집속속' 누리집을 통해 가능하며, LH 건설·매입임대주택 거주 입주민이면 누구나 이용할 수 있다. 시범 운영 동안 이용 고객을 대상으로 만족도 조사를 시행하며 추첨을 통해 온누리 상품권을...",
-"q": "매입임대",
-"src": "wsobi.com",
-"title": "LH, 3기 신도시 등 주택 1만 호 조기 착공 추진...AI 기반 임대주택 유지...",
-"url": "https://www.wsobi.com/news/articleView.html?idxno=400935"
 },
 "https://www.yna.co.kr/view/AKR20261228136700003?input=1195m": {
 "date": "2026-12-29 17:41",
